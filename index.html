@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROSTEPANOV ENGINEERING AI</title>
+<meta name="claude:search" content="Одностраничный сайт инженерной компании: подсчёт объёмов и ВОР, проверка смет подрядчиков, поиск ошибок в рабочей документации с помощью ИИ и проверкой инженера. Светлая чертёжная стилистика, анимированный чертёж стены, видео, цены, этапы работы, вопросы и контакты. Лендинг, визитка компании.">
+<meta name="description" content="Команда инженеров + ИИ, любые объекты: жилые, нежилые, промышленные, нефтегаз, Крайний Север: подсчёт объёмов и ВОР, проверка смет и КС-2 подрядчиков, ошибки в РД. Инженер проверяет каждую позицию. Первый заказ −20%.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#F3F1EC,#0F1E33);--paper:light-dark(#FFFFFF,#16294A);--ink:light-dark(#152A45,#EAF0F7);
+ --soft:light-dark(#4A5A70,#B5C2D3);--line:light-dark(rgba(31,58,95,.12),rgba(255,255,255,.12));
+ --grid:light-dark(rgba(31,58,95,.07),rgba(255,255,255,.05));--or:#E07A1F;--or2:light-dark(#C2620E,#F2A15A);
+ --navy:#152A45;--red:#D64541;--green:#2E9A57}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.blue{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:36px 36px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.03em;text-decoration:none;font-size:15px}
+.logo i{font-style:normal;width:36px;height:36px;border-radius:9px;background:var(--or);color:#fff;display:grid;place-items:center;font-weight:900;font-size:15px}
+nav{margin-left:auto;display:flex;gap:22px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;opacity:.8}nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn.or{background:var(--or);color:#fff}.btn.or:hover{background:#C9690F}
+.btn.ghost{border:2px solid var(--ink);color:var(--ink);background:transparent}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+header .btn{min-height:40px;padding:0 16px;font-size:14px}
+@media(max-width:860px){nav{display:none}header .btn{margin-left:auto;white-space:nowrap}}
+@media(max-width:520px){.logo{font-size:12px}.calc{font-size:13px}header .btn{padding:0 12px}}
+.hero{padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:44px;align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 18px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.08;margin:0 0 12px;font-weight:800;letter-spacing:-.015em}
+.lead{font-size:18px;color:var(--soft);max-width:560px;margin:0 0 26px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:32px}
+.facts b{display:block;font-size:30px;color:var(--or2);line-height:1.1}
+.facts span{color:var(--soft);font-size:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:0 14px 40px rgba(21,42,69,.08)}
+.draw{padding:20px}
+.draw svg{width:100%;height:auto;display:block}
+.draw svg .w{fill:none;stroke:var(--ink);stroke-width:5}
+.draw svg .d{stroke:#8A97A8;stroke-width:2.5}
+.draw svg text{font-family:'JetBrains Mono',monospace;fill:var(--soft)}
+.calc{font-family:'JetBrains Mono',monospace;font-size:15px;line-height:1.8;margin-top:12px;padding:12px 16px;border-radius:12px;background:color-mix(in srgb,var(--bg) 60%,var(--paper))}
+.calc .r{color:var(--red);font-weight:700}.calc .g{color:var(--green);font-weight:700}.calc .o{color:var(--or2);font-weight:700}
+.note{font-size:13px;color:var(--soft)}
+.anim .w,.anim .op{stroke-dasharray:1;stroke-dashoffset:1;animation:dr 1.6s ease-out forwards}
+.anim .op{animation-delay:1.4s}
+.anim .fade{opacity:0;animation:fd .6s ease-out forwards}
+@keyframes dr{to{stroke-dashoffset:0}}@keyframes fd{to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.anim .w,.anim .op{stroke-dashoffset:0;animation:none}.anim .fade{opacity:1;animation:none}}
+section{padding:72px 0}
+.band{background:var(--navy);color:#fff}
+.band .soft{color:#C9D3E0}
+.sub{color:var(--soft);max-width:640px;margin:0 0 34px;font-size:17px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.svc{padding:24px}
+.svc h3{margin:0 0 8px;font-size:19px}
+.svc p{margin:0 0 14px;color:var(--soft)}
+.svc .pr{font-weight:800;color:var(--or2)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{padding:24px;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--or);font-weight:800;font-size:22px;margin-bottom:14px}
+.step h3{margin:0 0 6px;font-size:18px}.step p{margin:0;color:#C9D3E0}
+.ai{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap;align-items:center;font-weight:700;font-size:18px}
+.ai span{padding:10px 16px;border-radius:12px;background:rgba(255,255,255,.08)}
+.ai em{font-style:normal;color:#F2A15A}
+.case{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:900px){.case{grid-template-columns:minmax(0,1fr)}}
+.bars{padding:24px}
+.bar{margin:14px 0}
+.bar .t{display:flex;justify-content:space-between;font-weight:600;font-size:15px;gap:10px}
+.bar .tr{height:14px;border-radius:7px;background:var(--line);overflow:hidden;margin-top:6px}
+.bar .tr div{height:100%;border-radius:7px;background:var(--or)}
+.bar .tr.b div{background:#8A97A8}
+.big{font-size:clamp(40px,6vw,64px);font-weight:800;color:var(--or2);line-height:1}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.kpis div{padding:18px}.kpis b{display:block;font-size:26px;color:var(--or2)}.kpis span{font-size:14px;color:var(--soft)}
+@media(max-width:520px){.kpis{grid-template-columns:minmax(0,1fr)}}
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:22px;justify-content:start}
+@media(max-width:640px){.vids{grid-template-columns:minmax(0,1fr)}}
+.vids video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#000;display:block}
+.vids p{margin:8px 0 0;font-weight:600}
+.price{width:100%;border-collapse:collapse;font-size:16px}
+.price td,.price th{padding:14px 12px;border-bottom:1px solid var(--line);text-align:left}
+.price th{font-size:14px;color:var(--soft);font-weight:600}
+.price td:last-child{font-weight:800;color:var(--or2);white-space:nowrap;text-align:right}
+.price th:last-child{text-align:right}
+.obj{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:900px){.obj{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.obj{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.price thead{display:none}.price tr{display:grid;grid-template-columns:1fr auto;padding:12px 0;border-bottom:1px solid var(--line)}.price td{border:0;padding:2px 0}.price td:nth-child(2){grid-row:2;color:var(--soft);font-size:14px}.price td:last-child{grid-row:1/3;grid-column:2;align-self:center;padding-left:10px}}
+.terms{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.terms span{padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font-weight:600;font-size:14px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{font-weight:700;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center}
+summary::after{content:'+';color:var(--or);font-size:26px;font-weight:600}
+details[open] summary::after{content:'−'}
+details p{margin:10px 0 0;color:var(--soft);max-width:760px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+.ok li{margin:8px 0;padding-left:28px;position:relative}
+.ok li::before{content:'';position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:4px;background:var(--or)}
+.ok{list-style:none;padding:0;margin:16px 0 0}
+.cta{background:var(--or);color:#fff}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px;align-items:center}
+@media(max-width:860px){.cta .wrap{grid-template-columns:minmax(0,1fr)}}
+.cta h2{color:#fff}.cta p{font-size:18px;margin:0}
+.box{background:#fff;color:var(--navy);border-radius:20px;padding:24px}
+.box label{display:block;font-weight:700;margin:0 0 6px;font-size:14px}
+.box select,.box textarea{width:100%;font:inherit;font-size:16px;padding:12px;border-radius:10px;border:1.5px solid #C9D3E0;margin-bottom:14px;background:#fff;color:var(--navy)}
+.box .btn{width:100%}
+.contacts{margin-top:14px;font-size:15px;line-height:1.8}
+footer{padding:30px 0;font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="logo" href="#top"><i>PS</i>PROSTEPANOV ENGINEERING AI</a>
+ <nav><a href="#services">Услуги</a><a href="#objects">Объекты</a><a href="#how">Как работаем</a><a href="#case">Пример</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a></nav>
+ <a class="btn or" href="#contact">Оценить задачу</a>
+</div></header>
+
+<main id="top">
+<section class="hero blue"><div class="wrap">
+ <div>
+  <h1>Объёмы, ВОР и проверка смет — в 2–3 раза быстрее. Каждую цифру проверяет инженер.</h1>
+  <p class="lead">Команда инженеров с опытом в строительстве более 5 лет + ИИ. Берём на себя самую трудоёмкую работу с проектной и рабочей документацией — для заказчиков, подрядчиков и ПТО. Любые объекты: жилые, нежилые, промышленные, нефтегаз, Крайний Север.</p>
+  <div class="row"><a class="btn or" href="#contact">Проверить 10 листов бесплатно</a><a class="btn ghost" href="#prices">Цены</a></div>
+  <div class="facts"><div><b>5+ лет</b><span>опыт в стройке</span></div><div><b>2 часа</b><span>оценка стоимости</span></div><div><b>2–4 дня</b><span>проверка сметы</span></div><div><b>−20%</b><span>на первый заказ</span></div></div>
+ </div>
+ <div class="card draw anim" aria-label="Пример разбора стены с проёмом">
+  <svg viewBox="0 0 920 540" role="img">
+   <line class="d fade" style="animation-delay:1.2s" x1="60" y1="40" x2="860" y2="40"/><line class="d fade" style="animation-delay:1.2s" x1="44" y1="80" x2="44" y2="480"/>
+   <text class="fade" style="animation-delay:1.3s" x="460" y="28" text-anchor="middle" font-size="28">6000</text>
+   <text class="fade" style="animation-delay:1.3s" x="-280" y="32" transform="rotate(-90)" text-anchor="middle" font-size="28">3000</text>
+   <rect class="w" pathLength="1" x="60" y="80" width="800" height="400"/>
+   <rect class="op" pathLength="1" x="360" y="200" width="200" height="280" fill="rgba(224,122,31,.16)" stroke="#E07A1F" stroke-width="5"/>
+   <text class="fade" style="animation-delay:2.4s;fill:#E07A1F;font-weight:700" x="460" y="350" text-anchor="middle" font-size="30">проём</text>
+   <text class="fade" style="animation-delay:2.4s;fill:#E07A1F" x="460" y="390" text-anchor="middle" font-size="26">1500×2100</text>
+  </svg>
+  <div class="calc fade" style="animation-delay:2.8s">Подрядчик: 6,0×3,0 = <span class="r">18,00 м²</span><br>По проекту: 18,0 − 1,5×2,1 = <span class="g">14,85 м²</span><br>Разница на одной стене: <span class="o">+3,15 м²</span></div>
+  <p class="note fade" style="animation-delay:3s;margin:10px 4px 0">Пример на условном объекте: так выглядит каждая позиция нашего реестра — с листом и формулой.</p>
+ </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <h2>Что мы делаем</h2>
+ <p class="sub">Берём весь спектр работ с проектной и рабочей документацией — от А до Я. Любые разделы: КЖ, КМ, КР, АР, ОВ, ВК, ЭОМ, СС, ТХ, НВК, генплан, наружные сети. Любые исходники: PDF, DWG, сканы, Excel-сметы.</p>
+ <div class="grid3" id="svc"></div>
+</div></section>
+
+<section id="objects" class="blue"><div class="wrap">
+ <h2>Любые объекты — от А до Я</h2>
+ <p class="sub">Работаем с объектами любого назначения и сложности, в том числе в условиях Крайнего Севера.</p>
+ <div class="grid3 obj">
+  <div class="card svc"><h3>🏢 Жилые здания</h3><p>Многоквартирные и малоэтажные дома, ИЖС, реконструкция и капремонт.</p></div>
+  <div class="card svc"><h3>🏬 Нежилые и общественные</h3><p>Офисы, торговля, школы, детские сады, больницы, спорт, административные здания.</p></div>
+  <div class="card svc"><h3>🏭 Промышленные объекты</h3><p>Цеха, склады, производственные базы, котельные, ангары, АБК.</p></div>
+  <div class="card svc"><h3>🛢 Нефть и газ</h3><p>Объекты нефтегазовых компаний: кустовые площадки, УКПГ, ДНС, вахтовые посёлки, инфраструктура месторождений.</p></div>
+  <div class="card svc"><h3>❄️ Крайний Север</h3><p>Проекты ЯНАО и северных регионов: свайные фундаменты, вечная мерзлота, термостабилизация, северное исполнение.</p></div>
+  <div class="card svc"><h3>🛣 Инфраструктура и сети</h3><p>Наружные сети, дороги и площадки, электроснабжение, тепло-, водоснабжение и канализация.</p></div>
+ </div>
+ <p class="note" style="margin-top:16px">Не нашли свой объект? Напишите — берём любые задачи по строительной документации.</p>
+</div></section>
+
+<section id="how" class="band"><div class="wrap">
+ <h2>Как мы работаем</h2>
+ <p class="sub soft">ИИ снимает рутину — инженер отвечает за результат. Ни одна цифра не уходит без ручной проверки.</p>
+ <div class="steps" id="steps"></div>
+ <div class="ai"><span>ИИ считает</span>→<span><em>Инженер проверяет</em></span>→<span>Вы получаете Excel с листом и формулой</span></div>
+</div></section>
+
+<section id="case" class="blue"><div class="wrap">
+ <h2>Пример: жилой дом, 5 этажей</h2>
+ <p class="sub">Демонстрационный кейс на условном объекте: разделы КЖ и АР, 40 листов, смета подрядчика на 14 позиций ВОР. Так выглядит результат нашей работы.</p>
+ <div class="case">
+  <div class="card bars">
+   <b>Объёмы: по проекту и в смете подрядчика</b>
+   <div id="bars"></div>
+   <p class="note">Серое — по рабочей документации, оранжевое — в смете подрядчика.</p>
+  </div>
+  <div>
+   <div class="card" style="padding:24px"><div class="note">Найдено завышение объёмов</div><div class="big">1,6 млн ₽</div><div class="note" style="margin-top:6px">≈3,5% сметы подрядчика на 45,9 млн ₽</div></div>
+   <div class="kpis"><div class="card"><b>3 дня</b><span>вместо 8–10 вручную</span></div><div class="card"><b>6</b><span>ошибок в РД, 2 критичные</span></div><div class="card"><b>15×</b><span>окупаемость работы</span></div></div>
+   <p class="note" style="margin-top:14px">Пример на условном объекте. Excel-файл с этим кейсом пришлём по запросу.</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="video"><div class="wrap">
+ <h2>Коротко — в видео</h2>
+ <p class="sub">15 секунд о том, кто мы и как находим лишние объёмы.</p>
+ <div class="vids">
+  <div><video src="media/kto-my.mp4" poster="media/kto-my.jpg" controls playsinline preload="none"></video><p>Кто мы и как работаем</p></div>
+  <div><video src="media/razbor.mp4" poster="media/razbor.jpg" controls playsinline preload="none"></video><p>Откуда в смете лишние метры</p></div>
+ </div>
+</div></section>
+
+<section id="prices" class="blue"><div class="wrap">
+ <h2>Цены</h2>
+ <p class="sub">Публикуем открыто, чтобы вы могли прикинуть бюджет до разговора. Точную цену называем за 2 часа по оглавлению комплекта.</p>
+ <div class="card" style="padding:8px 20px"><table class="price"><thead><tr><th>Услуга</th><th>Срок</th><th>Цена</th></tr></thead><tbody id="pr"></tbody></table></div>
+ <div class="terms"><span>Первый заказ −20%</span><span>Договор и акт</span><span>NDA до передачи документов</span><span>Предоплата 50%, остальное — после сдачи</span><span>Нашли нашу ошибку — исправим бесплатно</span></div>
+ <p class="note" style="margin-top:14px">Коэффициенты: жилые и офисные здания ×1,25, сложные объекты ×1,6; срочно ×1,3; только сканы ×1,2.</p>
+</div></section>
+
+<section id="about"><div class="wrap about">
+ <div>
+  <h2>Кто мы</h2>
+  <p class="sub" style="margin-bottom:0">PROSTEPANOV ENGINEERING AI — команда инженеров с опытом в строительстве более 5 лет: площадка, ПТО, сметы. Мы знаем, как это бывает на объекте: рабочка приходит за неделю до старта, смета подрядчика — на сотни позиций, а ПТО тонет в «Изм. 1, 2, 3…».</p>
+  <ul class="ok">
+   <li>Работаем официально: договор, NDA, акт</li>
+   <li>Руководитель — Степанов Евгений Владимирович, на связи лично и отвечает за сроки и качество</li>
+   <li>Новый Уренгой — работаем с объектами по всей России удалённо</li>
+  </ul>
+ </div>
+ <div class="card" style="padding:26px">
+  <b style="font-size:20px">Для кого</b>
+  <ul class="ok">
+   <li><b>Заказчики и технадзор</b> — проверка смет и КС-2 подрядчиков перед подписью</li>
+   <li><b>Подрядчики</b> — ВОР под тендер и КС-2, исполнительная, спецификации под закупку</li>
+   <li><b>ПТО</b> — разгрузка в пиковые моменты и сравнение версий РД</li>
+  </ul>
+ </div>
+</div></section>
+
+<section id="faq" class="blue"><div class="wrap">
+ <h2>Частые вопросы</h2>
+ <div id="qa" style="margin-top:20px"></div>
+</div></section>
+
+<section id="contact" class="cta"><div class="wrap">
+ <div>
+  <h2>Пришлите задачу — назовём цену за 2 часа</h2>
+  <p>Для знакомства проверим 10 листов бесплатно, без обязательств. Достаточно оглавления комплекта или фото листов.</p>
+  <div class="contacts">
+   📞 <b>+7 922 469-56-53</b> — WhatsApp, Telegram, звонок<br>
+   ✉️ <b>evgeniy_stepanov_1989@bk.ru</b><br>
+   Руководитель — Степанов Евгений Владимирович
+  </div>
+ </div>
+ <form class="box" id="f">
+  <label for="t">Что нужно сделать</label>
+  <select id="t"><option>Подсчёт объёмов и ВОР</option><option>Проверка сметы / КС-2 подрядчика</option><option>Поиск ошибок в РД</option><option>Спецификация материалов</option><option>Сравнение версий РД</option><option>Исполнительная документация</option><option>Бесплатная проверка 10 листов</option></select>
+  <label for="m">Объект и объём (по желанию)</label>
+  <textarea id="m" rows="3" placeholder="Например: жилой дом, КЖ, 40 листов, нужно до 15 января"></textarea>
+  <button class="btn or" type="submit">Написать в WhatsApp</button>
+  <p class="note" style="margin:10px 0 0;color:#4A5A70">Откроется WhatsApp с готовым сообщением. Если не открылся — напишите на +7 922 469-56-53.</p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© PROSTEPANOV ENGINEERING AI — инженерная обработка проектной документации с ИИ</span><span>+7 922 469-56-53 · evgeniy_stepanov_1989@bk.ru</span></div></footer>
+
+<script>
+{
+const S=[
+ ["Подсчёт объёмов и ВОР","ВОР в Excel: у каждой позиции лист проекта и формула подсчёта.","от 1 200 ₽ / лист","3–5 дней на раздел"],
+ ["Проверка смет и КС-2","Сверка с рабочкой и реестр расхождений с суммой переплаты в рублях.","от 120 ₽ / позиция","2–4 дня"],
+ ["Ошибки в рабочей документации","Нестыковки между КЖ, АР, ОВ, ВК, ЭОМ — реестр замечаний для проектировщика.","от 700 ₽ / лист","3–5 дней"],
+ ["Спецификации материалов","Сводная ведомость по чертежам, сгруппированная под закупку.","от 600 ₽ / лист","2–3 дня"],
+ ["Сравнение версий РД","Что изменилось в «Изм.» и как это влияет на объёмы и стоимость.","от 500 ₽ / лист","1–3 дня"],
+ ["Исполнительная документация","АОСР и реестры по шаблону заказчика и требованиям технадзора.","от 450 ₽ / акт","от 2 дней"]];
+document.getElementById('svc').innerHTML=S.map(s=>`<div class="card svc"><h3>${s[0]}</h3><p>${s[1]}</p><span class="pr">${s[2]}</span> <span class="note">· ${s[3]}</span></div>`).join('');
+document.getElementById('pr').innerHTML=S.map(s=>`<tr><td>${s[0]}</td><td>${s[3]}</td><td>${s[2]}</td></tr>`).join('')+
+ `<tr><td>Excel-шаблон / автоматизация для ПТО</td><td>5–10 дней</td><td>от 25 000 ₽</td></tr><tr><td>Абонентское сопровождение ПТО (до 40 ч/мес)</td><td>постоянно</td><td>65 000 ₽ / мес</td></tr>`;
+const P=[["Присылаете задачу","Оглавление комплекта или фото листов. Через 2 часа — цена, срок и что нужно от вас."],
+ ["ИИ делает черновик","Подсчёт объёмов по чертежам — в 2–3 раза быстрее, чем вручную."],
+ ["Инженер проверяет","Каждая позиция сверяется с листами и спецификациями, допущения выписываются отдельно."],
+ ["Сдаём результат","Excel с листом и формулой у каждой цифры, реестр замечаний. Любую позицию перепроверите за минуту."]];
+document.getElementById('steps').innerHTML=P.map(p=>`<div class="step"><h3>${p[0]}</h3><p>${p[1]}</p></div>`).join('');
+const B=[["Бетон плиты, м³",268.6,281.0],["Арматура, т",32.2,36.5],["Кладка стен, м³",412.3,438.9]];
+document.getElementById('bars').innerHTML=B.map(b=>{const m=Math.max(b[1],b[2]),f=v=>v.toLocaleString('ru-RU');return `<div class="bar"><div class="t"><span>${b[0]}</span><span>${f(b[1])} → <b style="color:var(--red)">${f(b[2])}</b></span></div><div class="tr b"><div style="width:${b[1]/m*100}%"></div></div><div class="tr"><div style="width:100%"></div></div></div>`}).join('');
+const Q=[["А если ИИ ошибётся?","ИИ делает только черновик. Каждую позицию проверяет инженер, у каждой цифры — лист и формула. Нашли нашу ошибку — исправим бесплатно, это прописано в договоре."],
+ ["Как с конфиденциальностью?","Подписываем NDA до передачи документов. Файлы используем только для вашего заказа."],
+ ["В каком виде присылать документы?","PDF (лучше векторный), DWG, сканы, Excel-сметы. Для оценки достаточно оглавления комплекта."],
+ ["Сколько стоит и как платить?","Цена — за листы, позиции или акты, см. таблицу. Работаем по договору: предоплата 50%, остальное — после сдачи. Первый заказ −20%."],
+ ["Можно сначала попробовать?","Да. Проверим 10 листов бесплатно — вы увидите формат и качество до заказа."],
+ ["Вы заменяете ПТО?","Нет. Мы снимаем с ПТО рутину в пиковые моменты, чтобы ваши инженеры занимались площадкой."]];
+document.getElementById('qa').innerHTML=Q.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+ const t=document.getElementById('t').value,m=document.getElementById('m').value.trim();
+ const txt=`Здравствуйте! Нужна услуга: ${t}.`+(m?` ${m}`:'');
+ const a=document.createElement('a');a.href='https://wa.me/79224695653?text='+encodeURIComponent(txt);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
