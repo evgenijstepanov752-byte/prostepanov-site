@@ -89,7 +89,7 @@ section{padding:72px 0}
 .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
 .kpis div{padding:18px}.kpis b{display:block;font-size:26px;color:var(--or2)}.kpis span{font-size:14px;color:var(--soft)}
 @media(max-width:520px){.kpis{grid-template-columns:minmax(0,1fr)}}
-.vids{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:22px;justify-content:start}
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,300px));gap:22px;justify-content:start}
 @media(max-width:640px){.vids{grid-template-columns:minmax(0,1fr)}}
 .vids video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#000;display:block}
 .vids p{margin:8px 0 0;font-weight:600}
@@ -172,7 +172,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <div class="step pn"><h3>📁 Исполнительная по ПНР</h3><p>Акты, ведомости, реестры и комплект документов для приёмки — аккуратно и в срок.</p></div>
   <div class="step pn"><h3>🛢 Нефтегаз и Север</h3><p>Документация ПНР для объектов месторождений и Крайнего Севера: кустовые площадки, УКПГ, ДНС, вахтовые посёлки.</p></div>
  </div>
- <div class="row" style="margin-top:28px"><a class="btn or" href="#contact">Обсудить документацию ПНР</a></div>
+ <div class="row" style="margin-top:28px;align-items:center;gap:24px"><video src="media/pnr.mp4" poster="media/pnr.jpg" controls playsinline preload="none" style="width:220px;aspect-ratio:9/16;border-radius:16px;background:#000"></video><div><p class="soft" style="margin:0 0 14px;max-width:420px">Посмотрите, как мы берём в работу технический отчёт: получаем данные, разбираем и проверяем, собираем комплект.</p><a class="btn or" href="#contact">Обсудить документацию ПНР</a></div></div>
 </div></section>
 
 <section id="objects" class="blue"><div class="wrap">
@@ -215,10 +215,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
 <section id="video"><div class="wrap">
  <h2>Коротко — в видео</h2>
- <p class="sub">15 секунд о том, кто мы и как находим лишние объёмы.</p>
+ <p class="sub">По 15 секунд: кто мы, как находим лишние объёмы и как готовим документацию ПНР.</p>
  <div class="vids">
   <div><video src="media/kto-my.mp4" poster="media/kto-my.jpg" controls playsinline preload="none"></video><p>Кто мы и как работаем</p></div>
   <div><video src="media/razbor.mp4" poster="media/razbor.jpg" controls playsinline preload="none"></video><p>Откуда в смете лишние метры</p></div>
+  <div><video src="media/pnr.mp4" poster="media/pnr.jpg" controls playsinline preload="none"></video><p>Документация ПНР: от данных до техотчёта</p></div>
  </div>
 </div></section>
 
