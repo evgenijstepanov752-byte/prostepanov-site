@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PROSTEPANOV ENGINEERING AI</title>
 <meta name="claude:search" content="Одностраничный сайт инженерной компании: подсчёт объёмов и ВОР, проверка смет подрядчиков, поиск ошибок в рабочей документации с помощью ИИ и проверкой инженера. Светлая чертёжная стилистика, анимированный чертёж стены, видео, цены, этапы работы, вопросы и контакты. Лендинг, визитка компании.">
-<meta name="description" content="Команда инженеров + ИИ, любые объекты: жилые, нежилые, промышленные, нефтегаз, Крайний Север: подсчёт объёмов и ВОР, проверка смет и КС-2 подрядчиков, ошибки в РД. Инженер проверяет каждую позицию. Первый заказ −20%.">
+<meta name="description" content="Команда инженеров + ИИ и своя команда наладчиков (ПНР электрики и автоматики, протоколы испытаний), любые объекты: жилые, нежилые, промышленные, нефтегаз, Крайний Север: подсчёт объёмов и ВОР, проверка смет и КС-2 подрядчиков, ошибки в РД. Инженер проверяет каждую позицию. Первый заказ −20%.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -72,7 +72,8 @@ section{padding:72px 0}
 @media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
 .step{padding:24px;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
 .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--or);font-weight:800;font-size:22px;margin-bottom:14px}
-.step h3{margin:0 0 6px;font-size:18px}.step p{margin:0;color:#C9D3E0}
+.step h3{margin:0 0 6px;font-size:18px}
+.step.pn::before{display:none}.step p{margin:0;color:#C9D3E0}
 .ai{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap;align-items:center;font-weight:700;font-size:18px}
 .ai span{padding:10px 16px;border-radius:12px;background:rgba(255,255,255,.08)}
 .ai em{font-style:normal;color:#F2A15A}
@@ -127,7 +128,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <body>
 <header><div class="wrap">
  <a class="logo" href="#top"><i>PS</i>PROSTEPANOV ENGINEERING AI</a>
- <nav><a href="#services">Услуги</a><a href="#objects">Объекты</a><a href="#how">Как работаем</a><a href="#case">Пример</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a></nav>
+ <nav><a href="#services">Услуги</a><a href="#pnr">Пусконаладка</a><a href="#objects">Объекты</a><a href="#how">Как работаем</a><a href="#case">Пример</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a></nav>
  <a class="btn or" href="#contact">Оценить задачу</a>
 </div></header>
 
@@ -135,7 +136,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <section class="hero blue"><div class="wrap">
  <div>
   <h1>Объёмы, ВОР и проверка смет — в 2–3 раза быстрее. Каждую цифру проверяет инженер.</h1>
-  <p class="lead">Команда инженеров с опытом в строительстве более 5 лет + ИИ. Берём на себя самую трудоёмкую работу с проектной и рабочей документацией — для заказчиков, подрядчиков и ПТО. Любые объекты: жилые, нежилые, промышленные, нефтегаз, Крайний Север.</p>
+  <p class="lead">Команда инженеров с опытом в строительстве более 5 лет + ИИ. Берём на себя самую трудоёмкую работу с проектной и рабочей документацией — для заказчиков, подрядчиков и ПТО. Своя команда наладчиков: пусконаладка электрики и автоматики. Любые объекты: жилые, нежилые, промышленные, нефтегаз, Крайний Север.</p>
   <div class="row"><a class="btn or" href="#contact">Проверить 10 листов бесплатно</a><a class="btn ghost" href="#prices">Цены</a></div>
   <div class="facts"><div><b>5+ лет</b><span>опыт в стройке</span></div><div><b>2 часа</b><span>оценка стоимости</span></div><div><b>2–4 дня</b><span>проверка сметы</span></div><div><b>−20%</b><span>на первый заказ</span></div></div>
  </div>
@@ -158,6 +159,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  <h2>Что мы делаем</h2>
  <p class="sub">Берём весь спектр работ с проектной и рабочей документацией — от А до Я. Любые разделы: КЖ, КМ, КР, АР, ОВ, ВК, ЭОМ, СС, ТХ, НВК, генплан, наружные сети. Любые исходники: PDF, DWG, сканы, Excel-сметы.</p>
  <div class="grid3" id="svc"></div>
+</div></section>
+
+<section id="pnr" class="band"><div class="wrap">
+ <h2>Пусконаладка: автоматика и электрика</h2>
+ <p class="sub soft">В компании работает своя команда наладчиков. Берём полный цикл пусконаладочных работ — от программы ПНР до протоколов и сдачи заказчику, а также проверку и анализ чужой документации.</p>
+ <div class="grid3 obj">
+  <div class="step pn"><h3>⚡ Электроустановки</h3><p>Испытания и измерения: сопротивление изоляции, металлосвязь, петля «фаза — нуль», заземляющие устройства, проверка автоматических выключателей и УЗО.</p></div>
+  <div class="step pn"><h3>🎛 Автоматика и КИПиА</h3><p>Наладка систем автоматизации и АСУ ТП, КИПиА, щитов управления, пожарной автоматики, вентиляции и ИТП. Проверка сигналов и алгоритмов.</p></div>
+  <div class="step pn"><h3>🛡 Релейная защита</h3><p>Наладка и проверка устройств РЗА, вторичных цепей и схем управления, подготовка к включению под напряжение.</p></div>
+  <div class="step pn"><h3>📋 Протоколы и отчёты</h3><p>Программы ПНР, протоколы испытаний, технический отчёт, исполнительная документация для сдачи заказчику и технадзору.</p></div>
+  <div class="step pn"><h3>🔍 Проверка и анализ</h3><p>Аудит протоколов и отчётов подрядчика: полнота испытаний, соответствие проекту и нормам, ошибки и пропуски — реестр замечаний.</p></div>
+  <div class="step pn"><h3>🛢 Нефтегаз и Север</h3><p>ПНР на объектах месторождений и в условиях Крайнего Севера: кустовые площадки, УКПГ, ДНС, вахтовые посёлки.</p></div>
+ </div>
+ <div class="row" style="margin-top:28px"><a class="btn or" href="#contact">Обсудить пусконаладку</a></div>
 </div></section>
 
 <section id="objects" class="blue"><div class="wrap">
@@ -252,7 +267,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
  </div>
  <form class="box" id="f">
   <label for="t">Что нужно сделать</label>
-  <select id="t"><option>Подсчёт объёмов и ВОР</option><option>Проверка сметы / КС-2 подрядчика</option><option>Поиск ошибок в РД</option><option>Спецификация материалов</option><option>Сравнение версий РД</option><option>Исполнительная документация</option><option>Бесплатная проверка 10 листов</option></select>
+  <select id="t"><option>Подсчёт объёмов и ВОР</option><option>Проверка сметы / КС-2 подрядчика</option><option>Поиск ошибок в РД</option><option>Спецификация материалов</option><option>Сравнение версий РД</option><option>Исполнительная документация</option><option>Пусконаладка: электрика / автоматика</option><option>Проверка протоколов ПНР</option><option>Бесплатная проверка 10 листов</option></select>
   <label for="m">Объект и объём (по желанию)</label>
   <textarea id="m" rows="3" placeholder="Например: жилой дом, КЖ, 40 листов, нужно до 15 января"></textarea>
   <button class="btn or" type="submit">Написать в WhatsApp</button>
@@ -271,7 +286,8 @@ const S=[
  ["Ошибки в рабочей документации","Нестыковки между КЖ, АР, ОВ, ВК, ЭОМ — реестр замечаний для проектировщика.","от 700 ₽ / лист","3–5 дней"],
  ["Спецификации материалов","Сводная ведомость по чертежам, сгруппированная под закупку.","от 600 ₽ / лист","2–3 дня"],
  ["Сравнение версий РД","Что изменилось в «Изм.» и как это влияет на объёмы и стоимость.","от 500 ₽ / лист","1–3 дня"],
- ["Исполнительная документация","АОСР и реестры по шаблону заказчика и требованиям технадзора.","от 450 ₽ / акт","от 2 дней"]];
+ ["Исполнительная документация","АОСР и реестры по шаблону заказчика и требованиям технадзора.","от 450 ₽ / акт","от 2 дней"],
+ ["Пусконаладочные работы","Электрика и автоматика: испытания, наладка, протоколы и технический отчёт — своя команда наладчиков.","по расчёту","по графику объекта"]];
 document.getElementById('svc').innerHTML=S.map(s=>`<div class="card svc"><h3>${s[0]}</h3><p>${s[1]}</p><span class="pr">${s[2]}</span> <span class="note">· ${s[3]}</span></div>`).join('');
 document.getElementById('pr').innerHTML=S.map(s=>`<tr><td>${s[0]}</td><td>${s[3]}</td><td>${s[2]}</td></tr>`).join('')+
  `<tr><td>Excel-шаблон / автоматизация для ПТО</td><td>5–10 дней</td><td>от 25 000 ₽</td></tr><tr><td>Абонентское сопровождение ПТО (до 40 ч/мес)</td><td>постоянно</td><td>65 000 ₽ / мес</td></tr>`;
