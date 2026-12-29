@@ -35,16 +35,16 @@ a{color:inherit}
 .blue{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:36px 36px}
 header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:16px;height:64px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.03em;text-decoration:none;font-size:15px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;white-space:nowrap;letter-spacing:.03em;text-decoration:none;font-size:15px}
 .logo i{font-style:normal;width:36px;height:36px;border-radius:9px;background:var(--or);color:#fff;display:grid;place-items:center;font-weight:900;font-size:15px}
 nav{margin-left:auto;display:flex;gap:22px;font-weight:600;font-size:15px}
-nav a{text-decoration:none;opacity:.8}nav a:hover{opacity:1}
+nav a{text-decoration:none;opacity:.8;white-space:nowrap}nav a:hover{opacity:1}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
 .btn.or{background:var(--or);color:#fff}.btn.or:hover{background:#C9690F}
 .btn.ghost{border:2px solid var(--ink);color:var(--ink);background:transparent}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--or);outline-offset:2px}
-header .btn{min-height:40px;padding:0 16px;font-size:14px}
-@media(max-width:860px){nav{display:none}header .btn{margin-left:auto;white-space:nowrap}}
+header .btn{min-height:40px;padding:0 16px;font-size:14px;white-space:nowrap}
+@media(max-width:1180px){nav{display:none}header .btn{margin-left:auto;white-space:nowrap}}
 @media(max-width:520px){.logo{font-size:12px}.calc{font-size:13px}header .btn{padding:0 12px}}
 .hero{padding:56px 0 64px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:44px;align-items:center}
@@ -112,6 +112,17 @@ section{padding:72px 0}
 .price th:last-child{text-align:right}
 .obj{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:900px){.obj{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.obj{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.price thead{display:none}.price tr{display:grid;grid-template-columns:1fr auto;padding:12px 0;border-bottom:1px solid var(--line)}.price td{border:0;padding:2px 0}.price td:nth-child(2){grid-row:2;color:var(--soft);font-size:14px}.price td:last-child{grid-row:1/3;grid-column:2;align-self:center;padding-left:10px}}
+.free{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:stretch}
+@media(max-width:980px){.free{grid-template-columns:minmax(0,1fr)}}
+.free .card{padding:24px;display:flex;flex-direction:column;gap:12px}
+.free .hot{background:var(--navy);color:#fff;border:0}
+.free .hot h3{font-size:28px;line-height:1.1;margin:0}.free .hot h3 em{font-style:normal;color:#F2A15A}
+.free .hot ul{margin:0;padding-left:20px;opacity:.9}.free .hot .btn{margin-top:auto}
+.free h3{margin:0;font-size:20px}
+.free .doc{display:flex;gap:16px;align-items:flex-start;text-decoration:none}
+.free .doc img{width:110px;flex:none;border-radius:8px;border:1px solid var(--line);box-shadow:0 6px 18px rgba(21,42,69,.12);background:#fff}
+.free .card .btn{margin-top:auto}
+.tagx{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--or2)}
 .terms{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .terms span{padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font-weight:600;font-size:14px}
 details{border-bottom:1px solid var(--line);padding:16px 0}
@@ -150,10 +161,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 <body>
 <header><div class="wrap">
  <a class="logo" href="#top"><i>PS</i>PROSTEPANOV ENGINEERING AI</a>
- <nav><a href="#services">Услуги</a><a href="#pnr">Документация ПНР</a><a href="#objects">Объекты</a><a href="#how">Как работаем</a><a href="#case">Пример</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a></nav>
+ <nav><a href="#services">Услуги</a><a href="#pnr">ПНР</a><a href="#objects">Объекты</a><a href="#how">Как работаем</a><a href="#case">Пример</a><a href="#free">Бесплатно</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a></nav>
  <a class="btn or" href="#contact">Оценить задачу</a>
 </div>
- <nav class="mnav" aria-label="Разделы"><a href="#services">Услуги</a><a href="#pnr">ПНР</a><a href="#objects">Объекты</a><a href="#how">Как работаем</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a><a href="#contact">Контакты</a></nav>
+ <nav class="mnav" aria-label="Разделы"><a href="#services">Услуги</a><a href="#pnr">ПНР</a><a href="#objects">Объекты</a><a href="#how">Как работаем</a><a href="#free">Бесплатно</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a><a href="#contact">Контакты</a></nav>
 </header>
 
 <main id="top">
@@ -232,7 +243,28 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   <div>
    <div class="card" style="padding:24px"><div class="note">Найдено завышение объёмов</div><div class="big">1,6 млн ₽</div><div class="note" style="margin-top:6px">≈3,5% сметы подрядчика на 45,9 млн ₽</div></div>
    <div class="kpis"><div class="card"><b>3 дня</b><span>вместо 8–10 вручную</span></div><div class="card"><b>6</b><span>ошибок в РД, 2 критичные</span></div><div class="card"><b>15×</b><span>окупаемость работы</span></div></div>
-   <p class="note" style="margin-top:14px">Пример на условном объекте. Excel-файл с этим кейсом пришлём по запросу.</p>
+   <p class="note" style="margin-top:14px">Пример на условном объекте. <a href="media/primer-otcheta.pdf" target="_blank" rel="noopener"><b>Смотреть отчёт по этому кейсу (PDF)</b></a> · Excel пришлём по запросу.</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="free"><div class="wrap">
+ <h2>Бесплатно — попробуйте до заказа</h2>
+ <p class="sub">Посмотрите, как выглядит наш результат, и проверьте нас на своём объекте — без оплаты и обязательств.</p>
+ <div class="free">
+  <div class="card hot">
+   <span class="tagx" style="color:#F2A15A">Без оплаты</span>
+   <h3>Проверим <em>10 листов</em> вашего проекта бесплатно</h3>
+   <ul><li>смета, КС-2, ВОР, РД или документация ПНР</li><li>покажем найденные ошибки и расхождения</li><li>NDA — до передачи документов</li><li>понравится — продолжим со скидкой 20% на первый заказ</li></ul>
+   <a class="btn or" href="https://wa.me/79224695653?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%2010%20%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2.%20%D0%9E%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%3A%20" target="_blank" rel="noopener">Хочу бесплатную проверку</a>
+  </div>
+  <div class="card">
+   <a class="doc" href="media/primer-otcheta.pdf" target="_blank" rel="noopener"><img src="media/primer-otcheta.jpg" alt="Пример отчёта о проверке" loading="lazy" width="110" height="156"><div><span class="tagx">PDF · 3 стр.</span><h3>Пример отчёта о проверке сметы и РД</h3><p class="note" style="margin:6px 0 0">Итог, ведомость объёмов со ссылками на листы, реестр замечаний к РД. Условный объект.</p></div></a>
+   <a class="btn ghost" href="media/primer-otcheta.pdf" target="_blank" rel="noopener">Открыть пример</a>
+  </div>
+  <div class="card">
+   <a class="doc" href="media/chek-list-ks2.pdf" target="_blank" rel="noopener"><img src="media/chek-list-ks2.jpg" alt="Чек-лист 20 проверок КС-2" loading="lazy" width="110" height="156"><div><span class="tagx">PDF · чек-лист</span><h3>20 проверок КС-2 перед подписанием</h3><p class="note" style="margin:6px 0 0">Реквизиты, объёмы, расценки, коэффициенты, итоги. Распечатайте и проверяйте акты сами.</p></div></a>
+   <a class="btn ghost" href="media/chek-list-ks2.pdf" target="_blank" rel="noopener" download>Скачать чек-лист</a>
   </div>
  </div>
 </div></section>
