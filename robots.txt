@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_src/
+
+Sitemap: https://evgenijstepanov752-byte.github.io/prostepanov-site/sitemap.xml

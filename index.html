@@ -2,382 +2,145 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PROSTEPANOV ENGINEERING AI — сметы, ВОР, КС-2 и документация ПНР</title>
-<meta name="description" content="Проверка смет и КС-2, подсчёт объёмов и ВОР, ошибки в РД, протоколы и техотчёты ПНР. ИИ + проверка инженера. Любые объекты, нефтегаз, Крайний Север. Первый заказ −20%.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PROSTEPANOV ENGINEERING AI — проверка смет, ВОР, КС-2, РД и документация ПНР</title>
+<meta name="description" content="Инженерный контроль документации: проверка смет, ВОР, КС-2 и рабочей документации, техническая документация ПНР. ИИ + проверка инженером. Кемерово, работаем по всей России. 10 листов — бесплатно.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://evgenijstepanov752-byte.github.io/prostepanov-site/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://mc.yandex.ru https://yastatic.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://mc.yandex.ru; font-src 'self'; media-src 'self'; connect-src 'self' https://mc.yandex.ru https://formspree.io https://api.web3forms.com; frame-src https://mc.yandex.ru; base-uri 'self'; form-action 'self' https://formspree.io https://api.web3forms.com">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="PROSTEPANOV ENGINEERING AI">
-<meta property="og:title" content="PROSTEPANOV ENGINEERING AI — сметы, ВОР, КС-2 и документация ПНР">
-<meta property="og:description" content="ИИ ускоряет работу — инженер проверяет каждую позицию. Любые объекты, включая нефтегаз и Крайний Север. 10 листов бесплатно.">
+<meta property="og:title" content="PROSTEPANOV ENGINEERING AI — проверка смет, ВОР, КС-2, РД и документация ПНР">
+<meta property="og:description" content="Инженерный контроль документации: проверка смет, ВОР, КС-2 и рабочей документации, техническая документация ПНР. ИИ + проверка инженером. Кемерово, работаем по всей России. 10 листов — бесплатно.">
 <meta property="og:url" content="https://evgenijstepanov752-byte.github.io/prostepanov-site/">
 <meta property="og:image" content="https://evgenijstepanov752-byte.github.io/prostepanov-site/media/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://evgenijstepanov752-byte.github.io/prostepanov-site/">
-<meta name="theme-color" content="#152A45">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%23E07A1F%22/%3E%3Ctext x=%2232%22 y=%2242%22 font-family=%22Arial%22 font-weight=%22900%22 font-size=%2228%22 fill=%22white%22 text-anchor=%22middle%22%3EPS%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;
- --bg:light-dark(#F3F1EC,#0F1E33);--paper:light-dark(#FFFFFF,#16294A);--ink:light-dark(#152A45,#EAF0F7);
- --soft:light-dark(#4A5A70,#B5C2D3);--line:light-dark(rgba(31,58,95,.12),rgba(255,255,255,.12));
- --grid:light-dark(rgba(31,58,95,.07),rgba(255,255,255,.05));--or:#E07A1F;--or2:light-dark(#C2620E,#F2A15A);
- --navy:#152A45;--red:#D64541;--green:#2E9A57}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-.blue{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:36px 36px}
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;gap:16px;height:64px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;white-space:nowrap;letter-spacing:.03em;text-decoration:none;font-size:15px}
-.logo i{font-style:normal;width:36px;height:36px;border-radius:9px;background:var(--or);color:#fff;display:grid;place-items:center;font-weight:900;font-size:15px}
-nav{margin-left:auto;display:flex;gap:22px;font-weight:600;font-size:15px}
-nav a{text-decoration:none;opacity:.8;white-space:nowrap}nav a:hover{opacity:1}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
-.btn.or{background:var(--or);color:#fff}.btn.or:hover{background:#C9690F}
-.btn.ghost{border:2px solid var(--ink);color:var(--ink);background:transparent}
-.btn:focus-visible,a:focus-visible{outline:3px solid var(--or);outline-offset:2px}
-header .btn{min-height:40px;padding:0 16px;font-size:14px;white-space:nowrap}
-@media(max-width:1180px){nav{display:none}header .btn{margin-left:auto;white-space:nowrap}}
-@media(max-width:520px){.logo{font-size:12px}.calc{font-size:13px}header .btn{padding:0 12px}}
-.hero{padding:56px 0 64px}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:44px;align-items:center}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 18px;font-weight:800;letter-spacing:-.02em}
-h2{font-size:clamp(28px,3.6vw,40px);line-height:1.08;margin:0 0 12px;font-weight:800;letter-spacing:-.015em}
-.lead{font-size:18px;color:var(--soft);max-width:560px;margin:0 0 26px}
-.row{display:flex;flex-wrap:wrap;gap:12px}
-.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:32px}
-.facts b{display:block;font-size:30px;color:var(--or2);line-height:1.1}
-.facts span{color:var(--soft);font-size:14px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:0 14px 40px rgba(21,42,69,.08)}
-.draw{padding:20px}
-.draw svg{width:100%;height:auto;display:block}
-.draw svg .w{fill:none;stroke:var(--ink);stroke-width:5}
-.draw svg .d{stroke:#8A97A8;stroke-width:2.5}
-.draw svg text{font-family:'JetBrains Mono',monospace;fill:var(--soft)}
-.calc{font-family:'JetBrains Mono',monospace;font-size:15px;line-height:1.8;margin-top:12px;padding:12px 16px;border-radius:12px;background:color-mix(in srgb,var(--bg) 60%,var(--paper))}
-.calc .r{color:var(--red);font-weight:700}.calc .g{color:var(--green);font-weight:700}.calc .o{color:var(--or2);font-weight:700}
-.note{font-size:13px;color:var(--soft)}
-.anim .w,.anim .op{stroke-dasharray:1;stroke-dashoffset:1;animation:dr 1.6s ease-out forwards}
-.anim .op{animation-delay:1.4s}
-.anim .fade{opacity:0;animation:fd .6s ease-out forwards}
-@keyframes dr{to{stroke-dashoffset:0}}@keyframes fd{to{opacity:1}}
-@media(prefers-reduced-motion:reduce){.anim .w,.anim .op{stroke-dashoffset:0;animation:none}.anim .fade{opacity:1;animation:none}}
-section{padding:72px 0}
-.band{background:var(--navy);color:#fff}
-.band .soft{color:#C9D3E0}
-.sub{color:var(--soft);max-width:640px;margin:0 0 34px;font-size:17px}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-.svc{padding:24px}
-.svc h3{margin:0 0 8px;font-size:19px}
-.svc p{margin:0 0 14px;color:var(--soft)}
-.svc .pr{font-weight:800;color:var(--or2)}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
-@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
-.step{padding:24px;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
-.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--or);font-weight:800;font-size:22px;margin-bottom:14px}
-.step h3{margin:0 0 6px;font-size:18px}
-.step.pn::before{display:none}.step p{margin:0;color:#C9D3E0}
-.ai{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap;align-items:center;font-weight:700;font-size:18px}
-.ai span{padding:10px 16px;border-radius:12px;background:rgba(255,255,255,.08)}
-.ai em{font-style:normal;color:#F2A15A}
-.case{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
-@media(max-width:900px){.case{grid-template-columns:minmax(0,1fr)}}
-.bars{padding:24px}
-.bar{margin:14px 0}
-.bar .t{display:flex;justify-content:space-between;font-weight:600;font-size:15px;gap:10px}
-.bar .tr{height:14px;border-radius:7px;background:var(--line);overflow:hidden;margin-top:6px}
-.bar .tr div{height:100%;border-radius:7px;background:var(--or)}
-.bar .tr.b div{background:#8A97A8}
-.big{font-size:clamp(40px,6vw,64px);font-weight:800;color:var(--or2);line-height:1}
-.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
-.kpis div{padding:18px}.kpis b{display:block;font-size:26px;color:var(--or2)}.kpis span{font-size:14px;color:var(--soft)}
-@media(max-width:520px){.kpis{grid-template-columns:minmax(0,1fr)}}
-.vids{display:grid;grid-template-columns:repeat(3,minmax(0,300px));gap:22px;justify-content:start}
-@media(max-width:640px){.vids{grid-template-columns:minmax(0,1fr)}}
-.vids video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#000;display:block}
-.vids p{margin:8px 0 0;font-weight:600}
-.price{width:100%;border-collapse:collapse;font-size:16px}
-.price td,.price th{padding:14px 12px;border-bottom:1px solid var(--line);text-align:left}
-.price th{font-size:14px;color:var(--soft);font-weight:600}
-.price td:last-child{font-weight:800;color:var(--or2);white-space:nowrap;text-align:right}
-.price th:last-child{text-align:right}
-.obj{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:900px){.obj{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.obj{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){.price thead{display:none}.price tr{display:grid;grid-template-columns:1fr auto;padding:12px 0;border-bottom:1px solid var(--line)}.price td{border:0;padding:2px 0}.price td:nth-child(2){grid-row:2;color:var(--soft);font-size:14px}.price td:last-child{grid-row:1/3;grid-column:2;align-self:center;padding-left:10px}}
-.free{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:stretch}
-@media(max-width:980px){.free{grid-template-columns:minmax(0,1fr)}}
-.free .card{padding:24px;display:flex;flex-direction:column;gap:12px}
-.free .hot{background:var(--navy);color:#fff;border:0}
-.free .hot h3{font-size:28px;line-height:1.1;margin:0}.free .hot h3 em{font-style:normal;color:#F2A15A}
-.free .hot ul{margin:0;padding-left:20px;opacity:.9}.free .hot .btn{margin-top:auto}
-.free h3{margin:0;font-size:20px}
-.free .doc{display:flex;gap:16px;align-items:flex-start;text-decoration:none}
-.free .doc img{width:110px;flex:none;border-radius:8px;border:1px solid var(--line);box-shadow:0 6px 18px rgba(21,42,69,.12);background:#fff}
-.free .card .btn{margin-top:auto}
-.tagx{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--or2)}
-.terms{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.terms span{padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font-weight:600;font-size:14px}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{font-weight:700;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center}
-summary::after{content:'+';color:var(--or);font-size:26px;font-weight:600}
-details[open] summary::after{content:'−'}
-details p{margin:10px 0 0;color:var(--soft);max-width:760px}
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
-@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
-.ok li{margin:8px 0;padding-left:28px;position:relative}
-.ok li::before{content:'';position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:4px;background:var(--or)}
-.ok{list-style:none;padding:0;margin:16px 0 0}
-.cta{background:var(--or);color:#fff}
-.cta .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px;align-items:center}
-@media(max-width:860px){.cta .wrap{grid-template-columns:minmax(0,1fr)}}
-.cta h2{color:#fff}.cta p{font-size:18px;margin:0}
-.box{background:#fff;color:var(--navy);border-radius:20px;padding:24px}
-.box label{display:block;font-weight:700;margin:0 0 6px;font-size:14px}
-.box select,.box textarea{width:100%;font:inherit;font-size:16px;padding:12px;border-radius:10px;border:1.5px solid #C9D3E0;margin-bottom:14px;background:#fff;color:var(--navy)}
-.box .btn{width:100%}
-.contacts{margin-top:14px;font-size:15px;line-height:1.8}
-footer{padding:30px 0 90px;font-size:14px;color:var(--soft)}
-@media(min-width:861px){footer{padding-bottom:30px}}
-.mnav{display:none}
-@media(max-width:860px){.mnav{display:flex;gap:8px;overflow-x:auto;padding:0 20px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.mnav::-webkit-scrollbar{display:none}
-.mnav a{flex:none;text-decoration:none;font-size:14px;font-weight:600;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper)}}
-.wa{position:fixed;right:16px;bottom:16px;z-index:6;display:none;align-items:center;gap:8px;background:#25D366;color:#fff;font-weight:800;text-decoration:none;padding:14px 18px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-@media(max-width:860px){.wa{display:inline-flex}}
-.contacts a{color:#fff}
-.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
-@media(max-width:900px){.trust{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.trust{grid-template-columns:minmax(0,1fr)}}
-.trust div{padding:18px}.trust b{display:block;font-size:17px;margin-bottom:4px}.trust span{font-size:14px;color:var(--soft)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
-</style>
+<meta name="theme-color" content="#142B46">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="media/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/Inter-400-800-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<script src="assets/theme.js?v=20261230"></script>
+<link rel="stylesheet" href="assets/site.css?v=20261230">
+<script src="assets/config.js?v=20261230" defer></script>
+<script src="assets/site.js?v=20261230" defer></script>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "PROSTEPANOV ENGINEERING AI", "url": "https://evgenijstepanov752-byte.github.io/prostepanov-site/", "image": "https://evgenijstepanov752-byte.github.io/prostepanov-site/media/og.jpg", "telephone": "+79224695653", "email": "evgeniy_stepanov_1989@bk.ru", "address": {"@type": "PostalAddress", "addressLocality": "Кемерово", "addressCountry": "RU"}, "areaServed": "RU", "founder": {"@type": "Person", "name": "Степанов Евгений Владимирович"}, "description": "Проверка смет, ВОР, КС-2 и рабочей документации; техническая документация ПНР по данным заказчика."}</script><script type='application/ld+json'>{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "А если ИИ ошибётся?", "acceptedAnswer": {"@type": "Answer", "text": "ИИ делает только черновик. Каждую позицию проверяет инженер, у каждой цифры — лист и формула. Замечания, вызванные нашей ошибкой, устраняем бесплатно — это закреплено в договоре."}}, {"@type": "Question", "name": "Как с конфиденциальностью?", "acceptedAnswer": {"@type": "Answer", "text": "Подписываем NDA до передачи документов. Файлы используем только для вашего заказа, по запросу удаляем после подписания акта. Использование облачных и ИИ-сервисов согласуется в Задании."}}, {"@type": "Question", "name": "В каком виде присылать документы?", "acceptedAnswer": {"@type": "Answer", "text": "PDF (лучше векторный), DWG, IFC, сканы, Excel-сметы. Для оценки достаточно оглавления комплекта."}}, {"@type": "Question", "name": "Сколько стоит и как платить?", "acceptedAnswer": {"@type": "Answer", "text": "Цена — за листы, позиции или акты, см. тарифы. Работаем по договору: предоплата 50%, остальное — после подписания акта. Первый заказ −20%."}}, {"@type": "Question", "name": "Можно сначала попробовать?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Проверим 10 листов бесплатно — вы увидите формат и качество до заказа."}}, {"@type": "Question", "name": "Вы выезжаете на объект и проводите испытания ПНР?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Мы работаем только с документами: вы присылаете данные измерений и испытаний, а мы оформляем протоколы, технический отчёт и программу ПНР, проверяем документы подрядчика. Испытания на объекте выполняет ваша бригада или лаборатория, она же подписывает протоколы."}}, {"@type": "Question", "name": "Ваш отчёт заменяет экспертизу или технадзор?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Результат носит информационно-аналитический характер и предназначен для ваших специалистов. Мы не вносим изменения в проектную документацию и не выдаём заключений экспертизы; окончательные решения принимает заказчик."}}, {"@type": "Question", "name": "Как передать большой объём документов?", "acceptedAnswer": {"@type": "Answer", "text": "Ссылкой на облако (Яндекс Диск, Mail.ru Облако, Google Drive) или архивом в WhatsApp, Telegram или на почту."}}, {"@type": "Question", "name": "Работаете с объектами в других регионах?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Работаем удалённо по всей России, в том числе с объектами нефтегаза и Крайнего Севера."}}, {"@type": "Question", "name": "Вы заменяете ПТО?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Мы снимаем с ПТО рутину в пиковые моменты, чтобы ваши инженеры занимались площадкой."}}]}</script>
 </head>
-<body>
-<header><div class="wrap">
- <a class="logo" href="#top"><i>PS</i>PROSTEPANOV ENGINEERING AI</a>
- <nav><a href="#services">Услуги</a><a href="#pnr">ПНР</a><a href="#objects">Объекты</a><a href="#how">Как работаем</a><a href="#case">Пример</a><a href="#free">Бесплатно</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a></nav>
- <a class="btn or" href="#contact">Оценить задачу</a>
+<body><a class="skip" href="#main">Перейти к содержанию</a>
+<header class="hdr"><div class="wrap">
+ <a class="logo" href="./" aria-label="PROSTEPANOV ENGINEERING AI — на главную"><span class="mk"><span>PS</span></span><span><b>PROSTEPANOV</b><small>Engineering AI</small></span></a>
+ <nav class="nav" aria-label="Основное меню">
+  <div class="dd"><button type="button" aria-expanded="false" aria-controls="dd-services">Услуги</button><div class="dd-menu" id="dd-services"><a href='smety-vor/'><span class='ic'><svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><rect x='4' y='3' width='16' height='18' rx='2'/><path d='M8 7h8M8 11h2M12 11h2M16 11v6M8 15h2M12 15h2M8 19h2M12 19h2'/></svg></span><span><b>Проверка смет и ВОР</b><span>Объёмы по чертежам, сверка со сметой подрядчика</span></span></a><a href='ks2/'><span class='ic'><svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z'/><path d='M14 3v6h6M8 14l2.5 2.5L16 11'/></svg></span><span><b>Проверка КС-2</b><span>Акты подрядчика до подписания: объёмы, расценки, итоги</span></span></a><a href='rd/'><span class='ic'><svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M3 21h18M5 21V8l7-5 7 5v13'/><path d='M9 21v-6h6v6M3 8h18' stroke-dasharray='2 2'/></svg></span><span><b>Инженерная документация и РД</b><span>Ошибки РД, спецификации, версии, исполнительная</span></span></a><a href='pnr/'><span class='ic'><svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M13 2 4 14h7l-1 8 9-12h-7z'/></svg></span><span><b>Электрика и документация ПНР</b><span>Протоколы, техотчёты и программы ПНР по вашим данным</span></span></a><a href='industrial/'><span class='ic'><svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M2 21h20M4 21V11l5 3V11l5 3V7l6 3v11'/><path d='M8 21v-3M12 21v-3M16 21v-3'/></svg></span><span><b>Промышленные и нефтегазовые объекты</b><span>Документация для промышленности, нефтегаза и Севера</span></span></a></div></div>
+  <a href='cases/'>Кейсы и примеры</a><a href='tarify/'>Тарифы</a><a href='about/'>О компании</a><a href='contacts/'>Контакты</a>
+ </nav>
+ <a class="btn btn-primary btn-sm cta" href="#free" data-goal="cta_free_header">Проверить 10 листов бесплатно</a>
+ <button class="theme-btn" type="button" aria-pressed="false" aria-label="Включить тёмную тему" title="Светлая / тёмная тема"><svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+ <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Открыть меню"><span></span></button>
+</div></header>
+<nav class="mnav" id="mnav" aria-label="Мобильное меню">
+ <a href="./">Главная</a><div class="lbl">Услуги</div><a class='sub' href='smety-vor/'>Проверка смет и ВОР</a><a class='sub' href='ks2/'>Проверка КС-2</a><a class='sub' href='rd/'>Инженерная документация и РД</a><a class='sub' href='pnr/'>Электрика и документация ПНР</a><a class='sub' href='industrial/'>Промышленные и нефтегазовые объекты</a><div class="lbl">Компания</div><a href='cases/'>Кейсы и примеры</a><a href='tarify/'>Тарифы</a><a href='about/'>О компании</a><a href='contacts/'>Контакты</a><a href="privacy/">Политика конфиденциальности</a>
+ <div class="btns"><a class="btn btn-primary" href="#free" data-goal="cta_free_menu">Проверить 10 листов бесплатно</a><a class="btn btn-wa" href="https://wa.me/79224695653?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D1%83%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8%20%D0%BF%D0%BE%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8." target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-tg" href="https://t.me/+79224695653" target="_blank" rel="noopener">Telegram</a></div>
+</nav><main id='main'><section class="hero2"><div class="bgimg" aria-hidden="true"></div><div class="wrap">
+ <div class="txt">
+  <div class="eyebrow">Industrial Intelligence · ИИ + инженер</div>
+  <h1>Инженерный контроль. Точность в цифрах. <em>Защита бюджета.</em></h1>
+  <p class="lead">Проверяем сметы, объёмы работ, КС-2 и рабочую документацию. Готовим техническую документацию ПНР для строительных и промышленных объектов.</p>
+  <div class="btns"><a class="btn btn-primary" href="#diag" data-goal="cta_free_hero">Проверить 10 листов бесплатно</a><a class="btn btn-line" href="media/primer-otcheta.pdf" target="_blank" rel="noopener" data-viewer="0" data-goal="cta_report_hero">Посмотреть пример отчёта</a></div>
+ </div>
+ <figure class="boss" style="margin:0"><img src="media/rukovoditel.jpg" alt="Степанов Евгений Владимирович — руководитель PROSTEPANOV ENGINEERING AI" width="900" height="1350" fetchpriority="high"><figcaption class="cap"><b>Степанов Евгений Владимирович</b><span>Руководитель · команда с опытом в строительстве более 5 лет</span></figcaption></figure>
+</div></section><section class='kstrip' aria-label='Показатели демонстрационного кейса'><div class='wrap'><div class='k'><svg viewBox='0 0 48 48' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' aria-hidden='true'><rect x='5' y='9' width='38' height='30' rx='4'/><path d='M20 31V17h6a4 4 0 0 1 0 8h-8M17 28h10'/></svg><div><b data-count='1608415' data-suf=' ₽'>1 608 415 ₽</b><span>найдено завышение объёмов</span></div></div><div class='k'><svg viewBox='0 0 48 48' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' aria-hidden='true'><rect x='9' y='5' width='30' height='38' rx='3'/><path d='M16 15h16M16 23h16M16 31h10'/></svg><div><b data-count='14'>14</b><span>позиций ВОР сверено со сметой</span></div></div><div class='k'><svg viewBox='0 0 48 48' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M24 6 44 40H4z'/><path d='M24 19v10M24 34v1'/></svg><div><b data-count='8'>8</b><span>позиций с отклонением более 3%</span></div></div><div class='k'><svg viewBox='0 0 48 48' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M10 26a14 14 0 0 1 28 0'/><path d='M7 26h34v4H7z'/><path d='M20 13v-3h8v3'/><path d='m17 38 5 4 9-10'/></svg><div><b data-count='100' data-suf='%'>100%</b><span>позиций проверяет инженер</span></div></div><div class='note'>Первые три показателя — демонстрационный объект, условные данные · <a href='cases/' style='color:#AEBBCB'>как считали</a></div></div></section><section id='services'><div class='wrap'><div class='sec-head'><div><div class='eyebrow'>Направления</div><h2>Три ключевых направления</h2><p class=lead>Весь спектр работ с проектной, рабочей, сметной и исполнительной документацией: КЖ, КМ, КР, АР, ОВ, ВК, ЭОМ, СС, ТХ, НВК, ГП, наружные сети. Исходники — PDF, DWG, IFC, сканы, Excel.</p></div><a class='btn btn-line' href='tarify/'>Все услуги и цены</a></div><div class='dirs'><a class='dir' href='smety-vor/'><span class='im'><img src='media/ill/dir-smeta.svg' alt='' width='800' height='500' loading='lazy'></span><span class='bd'><span class='no'>01</span><h3>Проверка смет и ВОР</h3><p>Считаем объёмы по чертежам и сверяем со сметой подрядчика. У каждой цифры — лист проекта и формула.</p><span class='more'><span>Подробнее</span><b>от 1 200 ₽ / лист</b></span></span></a><a class='dir' href='ks2/'><span class='im'><img src='media/ill/dir-ks2.svg' alt='' width='800' height='500' loading='lazy'></span><span class='bd'><span class='no'>02</span><h3>Проверка КС-2</h3><p>Проверяем акты до подписания: объёмы, нарастающий итог, расценки, коэффициенты, арифметика.</p><span class='more'><span>Подробнее</span><b>от 120 ₽ / позиция</b></span></span></a><a class='dir' href='pnr/'><span class='im'><img src='media/ill/dir-pnr.svg' alt='' width='800' height='500' loading='lazy'></span><span class='bd'><span class='no'>03</span><h3>Электрика и документация ПНР</h3><p>По вашим данным оформляем протоколы, технический отчёт и программу ПНР. Проверяем документы подрядчика.</p><span class='more'><span>Подробнее</span><b>по расчёту</b></span></span></a></div><div class='sublinks'><a href='rd/'><svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M3 21h18M5 21V8l7-5 7 5v13'/><path d='M9 21v-6h6v6M3 8h18' stroke-dasharray='2 2'/></svg>Инженерная документация и РД</a><a href='industrial/'><svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 2 8 22M12 2l4 20M6 14h12M7 9h10M10 22h4'/></svg>Промышленные и нефтегазовые объекты</a><a href='cases/'><svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z'/><circle cx='12' cy='12' r='3'/></svg>Кейсы и примеры работ</a><a href='tarify/'><svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z'/><path d='M14 3v6h6M8 12l5 6M13 12l-5 6'/></svg>Тарифы</a></div></div></section><section class="dark grid-bg" id="how"><div class="wrap"><div class="why">
+ <div><div class="eyebrow">Почему выбирают нас</div><h2>Почему выбирают PROSTEPANOV ENGINEERING AI</h2><p class="lead" style="color:#C9D3E0">ИИ снимает рутину — инженер отвечает за результат. Вы получаете отчёт, который можно проверить по каждому листу.</p>
+  <div class="btns"><a class="btn btn-primary" href="media/primer-otcheta.pdf" target="_blank" rel="noopener" data-viewer="0">Листать пример отчёта</a><a class="btn btn-line" href="media/demo-vor.xlsx" download>Excel-ведомость</a></div></div>
+ <div class="feat"><div><svg viewBox='0 0 24 24' width='34' height='34' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M3 21h18M5 21V8l7-5 7 5v13'/><path d='M9 21v-6h6v6M3 8h18' stroke-dasharray='2 2'/></svg><span>Лист и формула у каждой цифры</span></div><div><svg viewBox='0 0 24 24' width='34' height='34' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z'/><circle cx='12' cy='12' r='3'/></svg><span>Каждую позицию проверяет инженер</span></div><div><svg viewBox='0 0 24 24' width='34' height='34' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><rect x='4' y='11' width='16' height='10' rx='2'/><path d='M8 11V7a4 4 0 0 1 8 0v4'/></svg><span>NDA до передачи документов</span></div><div><svg viewBox='0 0 24 24' width='34' height='34' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M20 11a8 8 0 1 0-2.3 5.7'/><path d='M20 4v7h-7'/></svg><span>Свои ошибки исправляем бесплатно — п. 4.3 договора</span></div><div><svg viewBox='0 0 24 24' width='34' height='34' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><circle cx='12' cy='12' r='9'/><path d='M12 7v5l3 2'/></svg><span>Цена и срок — за 2 часа</span></div></div>
+ <a class="stack" href="media/primer-otcheta.pdf" target="_blank" rel="noopener" data-viewer="0" aria-label="Открыть пример отчёта для просмотра"><img src='media/primer-p1.jpg' alt='' width='397' height='562' loading='lazy'><img src='media/primer-p2.jpg' alt='' width='397' height='562' loading='lazy'><img src='media/primer-p3.jpg' alt='' width='397' height='562' loading='lazy'><span class="lbl"><svg viewBox='0 0 24 24' width='18' height='18' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z'/><circle cx='12' cy='12' r='3'/></svg> Пример отчёта · 3 стр.</span></a>
 </div>
- <nav class="mnav" aria-label="Разделы"><a href="#services">Услуги</a><a href="#pnr">ПНР</a><a href="#objects">Объекты</a><a href="#how">Как работаем</a><a href="#free">Бесплатно</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a><a href="#contact">Контакты</a></nav>
-</header>
-
-<main id="top">
-<section class="hero blue"><div class="wrap">
- <div>
-  <h1>Сметы, ВОР, КС-2 и документация ПНР — быстрее и с проверкой инженера</h1>
-  <p class="lead">Команда инженеров с опытом в строительстве более 5 лет и ИИ. Считаем объёмы, проверяем сметы и акты подрядчиков, находим ошибки в РД, оформляем протоколы и технические отчёты ПНР. Работаем удалённо с объектами по всей России — от жилых домов до месторождений Крайнего Севера.</p>
-  <div class="row"><a class="btn or" href="#contact">Проверить 10 листов бесплатно</a><a class="btn ghost" href="#prices">Цены</a></div>
-  <div class="facts"><div><b>5+ лет</b><span>опыт в стройке</span></div><div><b>2 часа</b><span>оценка стоимости</span></div><div><b>2–4 дня</b><span>проверка сметы</span></div><div><b>−20%</b><span>на первый заказ</span></div></div>
- </div>
- <div class="card draw anim" aria-label="Пример разбора стены с проёмом">
-  <svg viewBox="0 0 920 540" role="img">
-   <line class="d fade" style="animation-delay:1.2s" x1="60" y1="40" x2="860" y2="40"/><line class="d fade" style="animation-delay:1.2s" x1="44" y1="80" x2="44" y2="480"/>
-   <text class="fade" style="animation-delay:1.3s" x="460" y="28" text-anchor="middle" font-size="28">6000</text>
-   <text class="fade" style="animation-delay:1.3s" x="-280" y="32" transform="rotate(-90)" text-anchor="middle" font-size="28">3000</text>
-   <rect class="w" pathLength="1" x="60" y="80" width="800" height="400"/>
-   <rect class="op" pathLength="1" x="360" y="200" width="200" height="280" fill="rgba(224,122,31,.16)" stroke="#E07A1F" stroke-width="5"/>
-   <text class="fade" style="animation-delay:2.4s;fill:#E07A1F;font-weight:700" x="460" y="350" text-anchor="middle" font-size="30">проём</text>
-   <text class="fade" style="animation-delay:2.4s;fill:#E07A1F" x="460" y="390" text-anchor="middle" font-size="26">1500×2100</text>
-  </svg>
-  <div class="calc fade" style="animation-delay:2.8s">Подрядчик: 6,0×3,0 = <span class="r">18,00 м²</span><br>По проекту: 18,0 − 1,5×2,1 = <span class="g">14,85 м²</span><br>Разница на одной стене: <span class="o">+3,15 м²</span></div>
-  <p class="note fade" style="animation-delay:3s;margin:10px 4px 0">Пример на условном объекте: так выглядит каждая позиция нашего реестра — с листом и формулой.</p>
- </div>
-</div></section>
-
-<section id="services"><div class="wrap">
- <h2>Что мы делаем</h2>
- <p class="sub">Берём весь спектр работ с проектной и рабочей документацией — от А до Я. Любые разделы: КЖ, КМ, КР, АР, ОВ, ВК, ЭОМ, СС, ТХ, НВК, генплан, наружные сети. Любые исходники: PDF, DWG, сканы, Excel-сметы.</p>
- <div class="grid3" id="svc"></div>
-</div></section>
-
-<section id="pnr" class="band"><div class="wrap">
- <h2>Документация ПНР: электрика и автоматика</h2>
- <p class="sub soft">В компании есть специалисты по пусконаладке. Работаем только с документами: вы присылаете данные измерений и испытаний — мы оформляем протоколы, технический отчёт и программу ПНР. Сами работы на объекте выполняет ваша бригада или лаборатория.</p>
- <div class="grid3 obj">
-  <div class="step pn"><h3>📋 Протоколы испытаний и измерений</h3><p>Оформляем по вашим данным: сопротивление изоляции, металлосвязь, петля «фаза — нуль», заземляющие устройства, автоматы и УЗО, автоматика и КИПиА.</p></div>
-  <div class="step pn"><h3>📑 Технические отчёты</h3><p>Собираем всё в готовый технический отчёт по ПНР для сдачи заказчику и технадзору — по шаблону заказчика и требованиям норм.</p></div>
-  <div class="step pn"><h3>🗂 Программы ПНР</h3><p>Составляем программы и методики пусконаладочных работ по электрике, автоматике, АСУ ТП, вентиляции, ИТП, пожарной автоматике.</p></div>
-  <div class="step pn"><h3>🔍 Проверка и анализ</h3><p>Проверяем протоколы и отчёты подрядчика: полнота испытаний, соответствие проекту и нормам, ошибки и пропуски — реестр замечаний.</p></div>
-  <div class="step pn"><h3>📁 Исполнительная по ПНР</h3><p>Акты, ведомости, реестры и комплект документов для приёмки — аккуратно и в срок.</p></div>
-  <div class="step pn"><h3>🛢 Нефтегаз и Север</h3><p>Документация ПНР для объектов месторождений и Крайнего Севера: кустовые площадки, УКПГ, ДНС, вахтовые посёлки.</p></div>
- </div>
- <div class="row" style="margin-top:28px;align-items:center;gap:24px"><video src="media/pnr.mp4" poster="media/pnr.jpg" controls playsinline preload="none" style="width:220px;aspect-ratio:9/16;border-radius:16px;background:#000"></video><div><p class="soft" style="margin:0 0 14px;max-width:420px">Посмотрите, как мы берём в работу технический отчёт: получаем данные, разбираем и проверяем, собираем комплект.</p><a class="btn or" href="#contact">Обсудить документацию ПНР</a></div></div>
-</div></section>
-
-<section id="objects" class="blue"><div class="wrap">
- <h2>Любые объекты — от А до Я</h2>
- <p class="sub">Работаем с объектами любого назначения и сложности, в том числе в условиях Крайнего Севера.</p>
- <div class="grid3 obj">
-  <div class="card svc"><h3>🏢 Жилые здания</h3><p>Многоквартирные и малоэтажные дома, ИЖС, реконструкция и капремонт.</p></div>
-  <div class="card svc"><h3>🏬 Нежилые и общественные</h3><p>Офисы, торговля, школы, детские сады, больницы, спорт, административные здания.</p></div>
-  <div class="card svc"><h3>🏭 Промышленные объекты</h3><p>Цеха, склады, производственные базы, котельные, ангары, АБК.</p></div>
-  <div class="card svc"><h3>🛢 Нефть и газ</h3><p>Объекты нефтегазовых компаний: кустовые площадки, УКПГ, ДНС, вахтовые посёлки, инфраструктура месторождений.</p></div>
-  <div class="card svc"><h3>❄️ Крайний Север</h3><p>Проекты ЯНАО и северных регионов: свайные фундаменты, вечная мерзлота, термостабилизация, северное исполнение.</p></div>
-  <div class="card svc"><h3>🛣 Инфраструктура и сети</h3><p>Наружные сети, дороги и площадки, электроснабжение, тепло-, водоснабжение и канализация.</p></div>
- </div>
- <p class="note" style="margin-top:16px">Не нашли свой объект? Напишите — берём любые задачи по строительной документации.</p>
-</div></section>
-
-<section id="how" class="band"><div class="wrap">
- <h2>Как мы работаем</h2>
- <p class="sub soft">ИИ снимает рутину — инженер отвечает за результат. Ни одна цифра не уходит без ручной проверки.</p>
- <div class="steps" id="steps"></div>
- <div class="ai"><span>ИИ считает</span>→<span><em>Инженер проверяет</em></span>→<span>Вы получаете Excel с листом и формулой</span></div>
-</div></section>
-
-<section id="case" class="blue"><div class="wrap">
- <h2>Пример: жилой дом, 5 этажей</h2>
- <p class="sub">Демонстрационный кейс на условном объекте: разделы КЖ и АР, 40 листов, смета подрядчика на 14 позиций ВОР. Так выглядит результат нашей работы.</p>
- <div class="case">
-  <div class="card bars">
-   <b>Объёмы: по проекту и в смете подрядчика</b>
-   <div id="bars"></div>
-   <p class="note">Серое — по рабочей документации, оранжевое — в смете подрядчика.</p>
-  </div>
-  <div>
-   <div class="card" style="padding:24px"><div class="note">Найдено завышение объёмов</div><div class="big">1,6 млн ₽</div><div class="note" style="margin-top:6px">≈3,5% сметы подрядчика на 45,9 млн ₽</div></div>
-   <div class="kpis"><div class="card"><b>3 дня</b><span>вместо 8–10 вручную</span></div><div class="card"><b>6</b><span>ошибок в РД, 2 критичные</span></div><div class="card"><b>15×</b><span>окупаемость работы</span></div></div>
-   <p class="note" style="margin-top:14px">Пример на условном объекте. <a href="media/primer-otcheta.pdf" target="_blank" rel="noopener"><b>Смотреть отчёт по этому кейсу (PDF)</b></a> · Excel пришлём по запросу.</p>
-  </div>
- </div>
-</div></section>
-
-<section id="free"><div class="wrap">
- <h2>Бесплатно — попробуйте до заказа</h2>
- <p class="sub">Посмотрите, как выглядит наш результат, и проверьте нас на своём объекте — без оплаты и обязательств.</p>
- <div class="free">
-  <div class="card hot">
-   <span class="tagx" style="color:#F2A15A">Без оплаты</span>
-   <h3>Проверим <em>10 листов</em> вашего проекта бесплатно</h3>
-   <ul><li>смета, КС-2, ВОР, РД или документация ПНР</li><li>покажем найденные ошибки и расхождения</li><li>NDA — до передачи документов</li><li>понравится — продолжим со скидкой 20% на первый заказ</li></ul>
-   <a class="btn or" href="https://wa.me/79224695653?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%2010%20%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2.%20%D0%9E%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%3A%20" target="_blank" rel="noopener">Хочу бесплатную проверку</a>
-  </div>
-  <div class="card">
-   <a class="doc" href="media/primer-otcheta.pdf" target="_blank" rel="noopener"><img src="media/primer-otcheta.jpg" alt="Пример отчёта о проверке" loading="lazy" width="110" height="156"><div><span class="tagx">PDF · 3 стр.</span><h3>Пример отчёта о проверке сметы и РД</h3><p class="note" style="margin:6px 0 0">Итог, ведомость объёмов со ссылками на листы, реестр замечаний к РД. Условный объект.</p></div></a>
-   <a class="btn ghost" href="media/primer-otcheta.pdf" target="_blank" rel="noopener">Открыть пример</a>
-  </div>
-  <div class="card">
-   <a class="doc" href="media/chek-list-ks2.pdf" target="_blank" rel="noopener"><img src="media/chek-list-ks2.jpg" alt="Чек-лист 20 проверок КС-2" loading="lazy" width="110" height="156"><div><span class="tagx">PDF · чек-лист</span><h3>20 проверок КС-2 перед подписанием</h3><p class="note" style="margin:6px 0 0">Реквизиты, объёмы, расценки, коэффициенты, итоги. Распечатайте и проверяйте акты сами.</p></div></a>
-   <a class="btn ghost" href="media/chek-list-ks2.pdf" target="_blank" rel="noopener" download>Скачать чек-лист</a>
-  </div>
- </div>
-</div></section>
-
-<section id="video"><div class="wrap">
- <h2>Коротко — в видео</h2>
- <p class="sub">По 15–18 секунд: кто мы, как находим лишние объёмы и как готовим документацию ПНР.</p>
- <div class="vids">
-  <div><video src="media/kto-my.mp4" poster="media/kto-my.jpg" controls playsinline preload="none"></video><p>Кто мы и как работаем</p></div>
-  <div><video src="media/razbor.mp4" poster="media/razbor.jpg" controls playsinline preload="none"></video><p>Откуда в смете лишние метры</p></div>
-  <div><video src="media/pnr.mp4" poster="media/pnr.jpg" controls playsinline preload="none"></video><p>Документация ПНР: от данных до техотчёта</p></div>
- </div>
-</div></section>
-
-<section id="prices" class="blue"><div class="wrap">
- <h2>Цены</h2>
- <p class="sub">Публикуем открыто, чтобы вы могли прикинуть бюджет до разговора. Точную цену называем за 2 часа по оглавлению комплекта.</p>
- <div class="card" style="padding:8px 20px"><table class="price"><thead><tr><th>Услуга</th><th>Срок</th><th>Цена</th></tr></thead><tbody id="pr"></tbody></table></div>
- <div class="terms"><span>Первый заказ −20%</span><span>Договор и акт</span><span>NDA до передачи документов</span><span>Предоплата 50%, остальное — после сдачи</span><span>Нашли нашу ошибку — исправим бесплатно</span></div>
- <p class="note" style="margin-top:14px">Цены указаны «от». Итог зависит от сложности объекта, срочности и качества исходников — точную сумму и срок назовём до начала работ и закрепим в договоре.</p>
-</div></section>
-
-<section id="about"><div class="wrap about">
- <div>
-  <h2>Кто мы</h2>
-  <p class="sub" style="margin-bottom:0">PROSTEPANOV ENGINEERING AI — команда инженеров с опытом в строительстве более 5 лет: площадка, ПТО, сметы. Мы знаем, как это бывает на объекте: рабочка приходит за неделю до старта, смета подрядчика — на сотни позиций, а ПТО тонет в «Изм. 1, 2, 3…».</p>
-  <ul class="ok">
-   <li>Работаем официально: договор, NDA, акт</li>
-   <li>Руководитель — Степанов Евгений Владимирович, на связи лично и отвечает за сроки и качество</li>
-   <li>Кемерово — работаем с объектами по всей России удалённо</li>
-  </ul>
-  <div class="trust">
-   <div class="card"><b>Прозрачность</b><span>У каждой цифры — лист проекта и формула</span></div>
-   <div class="card"><b>Гарантия</b><span>Нашли нашу ошибку — исправим бесплатно</span></div>
-   <div class="card"><b>Конфиденциальность</b><span>NDA до передачи документов</span></div>
-   <div class="card"><b>Сроки</b><span>Фиксируем в договоре до начала работ</span></div>
-  </div>
- </div>
- <div class="card" style="padding:26px">
-  <b style="font-size:20px">Для кого</b>
-  <ul class="ok">
-   <li><b>Заказчики и технадзор</b> — проверка смет и КС-2 подрядчиков перед подписью</li>
-   <li><b>Подрядчики</b> — ВОР под тендер и КС-2, исполнительная, спецификации под закупку</li>
-   <li><b>ПТО</b> — разгрузка в пиковые моменты и сравнение версий РД</li>
-  </ul>
- </div>
-</div></section>
-
-<section id="faq" class="blue"><div class="wrap">
- <h2>Частые вопросы</h2>
- <div id="qa" style="margin-top:20px"></div>
-</div></section>
-
-<section id="contact" class="cta"><div class="wrap">
- <div>
-  <h2>Пришлите задачу — назовём цену за 2 часа</h2>
-  <p>Для знакомства проверим 10 листов бесплатно, без обязательств. Достаточно оглавления комплекта или фото листов.</p>
-  <div class="contacts">
-   📞 <a href="tel:+79224695653"><b>+7 922 469-56-53</b></a> — звонок<br>
-   💬 <a href="https://wa.me/79224695653" target="_blank" rel="noopener"><b>WhatsApp</b></a> · <a href="https://t.me/+79224695653" target="_blank" rel="noopener"><b>Telegram</b></a><br>
-   ✉️ <a href="mailto:evgeniy_stepanov_1989@bk.ru"><b>evgeniy_stepanov_1989@bk.ru</b></a><br>
-   Руководитель — Степанов Евгений Владимирович
-  </div>
- </div>
- <form class="box" id="f">
-  <label for="t">Что нужно сделать</label>
-  <select id="t"><option>Подсчёт объёмов и ВОР</option><option>Проверка сметы / КС-2 подрядчика</option><option>Поиск ошибок в РД</option><option>Спецификация материалов</option><option>Сравнение версий РД</option><option>Исполнительная документация</option><option>Протоколы / техотчёт / программа ПНР</option><option>Проверка протоколов ПНР</option><option>Бесплатная проверка 10 листов</option></select>
-  <label for="m">Объект и объём (по желанию)</label>
-  <textarea id="m" rows="3" placeholder="Например: жилой дом, КЖ, 40 листов, нужно до 15 января"></textarea>
-  <button class="btn or" type="submit">Написать в WhatsApp</button>
-  <p class="note" style="margin:10px 0 0;color:#4A5A70">Откроется WhatsApp с готовым сообщением — данные никуда не сохраняются на сайте. Если не открылся — напишите на +7 922 469-56-53.</p>
+<div style="margin-top:64px"><div class='steps'><div><h3>Присылаете задачу</h3><p>Оглавление комплекта или фото листов. Через 2 часа — цена, срок и список того, что нужно от вас.</p></div><div><h3>Договор, NDA, Задание</h3><p>Фиксируем состав работ, срок, стоимость и формат результата. Предоплата 50%.</p></div><div><h3>ИИ + инженер</h3><p>ИИ делает черновой подсчёт и сверку. Инженер проверяет каждую позицию по листам и спецификациям.</p></div><div><h3>Сдаём результат</h3><p>Excel с листом и формулой у каждой цифры, реестр замечаний, отчёт. Акт — замечания — исправление.</p></div></div></div>
+<div class='flow'><span>ИИ считает</span><i>→</i><span><em>Инженер проверяет</em></span><i>→</i><span>Вы получаете Excel с листом и формулой у каждой цифры</span></div>
+</div></section><section class="diag bg-grey" id="diag" style="padding-top:56px"><div class="wrap"><div class="box">
+ <div class="ico"><svg viewBox='0 0 24 24' width='30' height='30' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z'/><circle cx='12' cy='12' r='3'/></svg></div>
+ <div><h3>Бесплатная диагностика</h3><p>Проверим до 10 листов вашего проекта и покажем найденные ошибки. Без оплаты и обязательств.</p></div>
+ <form class="diag-form" novalidate aria-label="Бесплатная диагностика">
+  <label class="sr" for="dg-s">Направление</label><select id="dg-s" name="service"><option value='Бесплатная проверка 10 листов' selected>Бесплатная проверка 10 листов</option><option value='Оценка стоимости'>Оценка стоимости</option><option value='Объёмы и ВОР'>Объёмы и ВОР</option><option value='Проверка сметы / КС-2'>Проверка сметы / КС-2</option><option value='Ошибки в РД'>Ошибки в РД</option><option value='Спецификации'>Спецификации</option><option value='Сравнение версий РД'>Сравнение версий РД</option><option value='Исполнительная'>Исполнительная</option><option value='Документация ПНР'>Документация ПНР</option><option value='Сопровождение ПТО'>Сопровождение ПТО</option></select>
+  <label class="sr" for="dg-c">Телефон или e-mail</label><input id="dg-c" name="contact" type="text" maxlength="120" autocomplete="tel" placeholder="Телефон или e-mail" required>
+  <button class="btn btn-primary" type="submit" style="height:52px">Получить диагностику</button>
+  <div class="hp" aria-hidden="true"><label for="dg-w">Не заполняйте</label><input id="dg-w" name="website" tabindex="-1" autocomplete="off"></div>
+  <div class="meta"><label><input type="checkbox" name="consent"> Согласен с <a href="privacy/" target="_blank" rel="noopener">политикой конфиденциальности</a></label><span>Откроется WhatsApp с готовым сообщением · NDA — до передачи документов</span></div>
+  <div class="fstatus" role="status" aria-live="polite"></div>
  </form>
-</div></section>
-</main>
-
-<footer><div class="wrap"><span>© 2026 PROSTEPANOV ENGINEERING AI · Кемерово · работаем по всей России<br>Руководитель — Степанов Евгений Владимирович</span><span>+7 922 469-56-53 · evgeniy_stepanov_1989@bk.ru</span></div></footer>
-<a class="wa" href="https://wa.me/79224695653?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D1%83%20%D0%BF%D0%BE%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8." target="_blank" rel="noopener" aria-label="Написать в WhatsApp">💬 WhatsApp</a>
-
-<script>
-{
-const S=[
- ["Подсчёт объёмов и ВОР","ВОР в Excel: у каждой позиции лист проекта и формула подсчёта.","от 1 200 ₽ / лист","3–5 дней на раздел"],
- ["Проверка смет и КС-2","Сверка с рабочкой и реестр расхождений с суммой переплаты в рублях.","от 120 ₽ / позиция","2–4 дня"],
- ["Ошибки в рабочей документации","Нестыковки между КЖ, АР, ОВ, ВК, ЭОМ — реестр замечаний для проектировщика.","от 700 ₽ / лист","3–5 дней"],
- ["Спецификации материалов","Сводная ведомость по чертежам, сгруппированная под закупку.","от 600 ₽ / лист","2–3 дня"],
- ["Сравнение версий РД","Что изменилось в «Изм.» и как это влияет на объёмы и стоимость.","от 500 ₽ / лист","1–3 дня"],
- ["Исполнительная документация","АОСР и реестры по шаблону заказчика и требованиям технадзора.","от 450 ₽ / акт","от 2 дней"],
- ["Документация ПНР","Протоколы по вашим данным, технический отчёт, программа ПНР по электрике и автоматике.","по расчёту","по объёму"]];
-document.getElementById('svc').innerHTML=S.map(s=>`<div class="card svc"><h3>${s[0]}</h3><p>${s[1]}</p><span class="pr">${s[2]}</span> <span class="note">· ${s[3]}</span></div>`).join('');
-document.getElementById('pr').innerHTML=S.map(s=>`<tr><td>${s[0]}</td><td>${s[3]}</td><td>${s[2]}</td></tr>`).join('')+
- `<tr><td>Excel-шаблон / автоматизация для ПТО</td><td>5–10 дней</td><td>от 25 000 ₽</td></tr><tr><td>Абонентское сопровождение ПТО (до 40 ч/мес)</td><td>постоянно</td><td>65 000 ₽ / мес</td></tr>`;
-const P=[["Присылаете задачу","Оглавление комплекта или фото листов. Через 2 часа — цена, срок и что нужно от вас."],
- ["ИИ делает черновик","Подсчёт объёмов по чертежам — в 2–3 раза быстрее, чем вручную."],
- ["Инженер проверяет","Каждая позиция сверяется с листами и спецификациями, допущения выписываются отдельно."],
- ["Сдаём результат","Excel с листом и формулой у каждой цифры, реестр замечаний. Любую позицию перепроверите за минуту."]];
-document.getElementById('steps').innerHTML=P.map(p=>`<div class="step"><h3>${p[0]}</h3><p>${p[1]}</p></div>`).join('');
-const B=[["Бетон плиты, м³",268.6,281.0],["Арматура, т",32.2,36.5],["Кладка стен, м³",412.3,438.9]];
-document.getElementById('bars').innerHTML=B.map(b=>{const m=Math.max(b[1],b[2]),f=v=>v.toLocaleString('ru-RU');return `<div class="bar"><div class="t"><span>${b[0]}</span><span>${f(b[1])} → <b style="color:var(--red)">${f(b[2])}</b></span></div><div class="tr b"><div style="width:${b[1]/m*100}%"></div></div><div class="tr"><div style="width:100%"></div></div></div>`}).join('');
-const Q=[["А если ИИ ошибётся?","ИИ делает только черновик. Каждую позицию проверяет инженер, у каждой цифры — лист и формула. Нашли нашу ошибку — исправим бесплатно, это прописано в договоре."],
- ["Как с конфиденциальностью?","Подписываем NDA до передачи документов. Файлы используем только для вашего заказа."],
- ["В каком виде присылать документы?","PDF (лучше векторный), DWG, сканы, Excel-сметы. Для оценки достаточно оглавления комплекта."],
- ["Сколько стоит и как платить?","Цена — за листы, позиции или акты, см. таблицу. Работаем по договору: предоплата 50%, остальное — после сдачи. Первый заказ −20%."],
- ["Можно сначала попробовать?","Да. Проверим 10 листов бесплатно — вы увидите формат и качество до заказа."],
- ["Вы выезжаете на объект и проводите испытания ПНР?","Нет. Мы работаем только с документами: вы присылаете данные измерений и испытаний, а мы оформляем протоколы, технический отчёт и программу ПНР, проверяем документы подрядчика. Испытания на объекте выполняет ваша бригада или лаборатория."],
- ["Как передать большой объём документов?","Ссылкой на облако (Яндекс Диск, Google Drive, Mail.ru Облако) или архивом в WhatsApp, Telegram или на почту. Для оценки хватит оглавления комплекта."],
- ["Работаете с объектами в других регионах?","Да. Работаем удалённо по всей России, в том числе с объектами нефтегаза и Крайнего Севера."],
- ["Вы заменяете ПТО?","Нет. Мы снимаем с ПТО рутину в пиковые моменты, чтобы ваши инженеры занимались площадкой."]];
-document.getElementById('qa').innerHTML=Q.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
- const t=document.getElementById('t').value,m=document.getElementById('m').value.trim();
- const txt=`Здравствуйте! Нужна услуга: ${t}.`+(m?` ${m}`:'');
- const a=document.createElement('a');a.href='https://wa.me/79224695653?text='+encodeURIComponent(txt);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();});
-}
-</script>
-</body>
-</html>
+</div></div></section><section id='objects'><div class='wrap'><div class='sec-head'><div><div class='eyebrow'>Сложные объекты</div><h2>Работаем со сложными объектами</h2><p class=lead>Промышленность, нефтегаз, энергетика и Крайний Север — а также жилые и общественные здания любой этажности.</p></div><a class='btn btn-line' href='industrial/'>Промышленность и нефтегаз</a></div><div class='objs2'><a class='ocard' href='industrial/'><img src='media/ill/obj-oil.svg' alt='' width='800' height='500' loading='lazy'><b>Нефтегазовые объекты<small>кустовые площадки, УКПГ, ДНС</small></b></a><a class='ocard' href='industrial/'><img src='media/ill/obj-plant.svg' alt='' width='800' height='500' loading='lazy'><b>Промышленные предприятия<small>цеха, котельные, производственные базы</small></b></a><a class='ocard' href='industrial/'><img src='media/ill/obj-power.svg' alt='' width='800' height='500' loading='lazy'><b>Энергетика и электросети<small>ТП, КТП, ВЛ и КЛ, электроснабжение</small></b></a><a class='ocard' href='industrial/'><img src='media/ill/obj-infra.svg' alt='' width='800' height='500' loading='lazy'><b>Инфраструктура и сети<small>мосты, дороги, наружные сети</small></b></a><div class='cta-card'><svg viewBox='0 0 24 24' width='40' height='40' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 2v20M3.5 7l17 10M20.5 7l-17 10M9 4l3 2 3-2M9 20l3-2 3 2'/></svg><b>Объект на Крайнем Севере или нестандартная задача?</b><a class='btn btn-primary btn-sm' href='#contact' data-service='quote' data-goal='cta_objects'>Обсудить объект</a></div></div></div></section><section id='about'><div class='wrap'><div class="founder"><div class="ph"><img src="media/rukovoditel.jpg" alt="Степанов Евгений Владимирович" width="900" height="1350" loading="lazy"></div>
+ <div><div class="eyebrow">Руководитель</div><h2 style="margin-bottom:22px">Лично отвечаю за договор, сроки и качество</h2>
+  <blockquote>Наша задача — чтобы вы подписывали сметы и акты, понимая каждую цифру. Поэтому у каждой позиции — лист проекта и формула, а свои ошибки мы исправляем бесплатно.</blockquote>
+  <div class="sig"><b>Степанов Евгений Владимирович</b><span>Руководитель PROSTEPANOV ENGINEERING AI · Кемерово, работаем по всей России</span></div>
+  <div class="btns" style="margin-top:26px"><a class="btn btn-wa" href="https://wa.me/79224695653?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D1%83%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8%20%D0%BF%D0%BE%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8." target="_blank" rel="noopener">Написать в WhatsApp</a><a class="btn btn-line" href="tel:+79224695653">+7 922 469-56-53</a><a class="btn btn-line" href="about/">О компании</a></div></div></div></div></section><section id='case'><div class='wrap'><div class='sec-head'><div><div class='eyebrow'>Доказательная база</div><h2>Пример: жилой дом, 5 этажей</h2><p class=lead>Демонстрационный кейс на условном объекте: разделы КЖ и АР, 40 листов, смета подрядчика — 14 позиций ВОР. Так выглядит результат нашей работы.</p></div><a class='btn btn-line' href='cases/'>Все примеры</a></div><div class="case"><div class="card bars"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center"><b>Объёмы: по проекту и в смете подрядчика</b><span class="badge">Демо · условные данные</span></div><div class='bar'><div class='t'><span>Бетон фундаментной плиты, м³</span><span>268,6 → <b style='color:var(--bad)'>281</b></span></div><div class='tr rd'><div style='width:95.6%'></div></div><div class='tr sm'><div style='width:100%'></div></div></div><div class='bar'><div class='t'><span>Арматура плиты, т</span><span>32,2 → <b style='color:var(--bad)'>36,5</b></span></div><div class='tr rd'><div style='width:88.2%'></div></div><div class='tr sm'><div style='width:100%'></div></div></div><div class='bar'><div class='t'><span>Кладка наружных стен, м³</span><span>318,5 → <b style='color:var(--bad)'>342</b></span></div><div class='tr rd'><div style='width:93.1%'></div></div><div class='tr sm'><div style='width:100%'></div></div></div><div class='bar'><div class='t'><span>Утепление фасада, м²</span><span>1 462 → <b style='color:var(--bad)'>1 590</b></span></div><div class='tr rd'><div style='width:91.9%'></div></div><div class='tr sm'><div style='width:100%'></div></div></div><div class="legend"><span><i style="background:#8A97A8"></i>по рабочей документации</span><span><i style="background:var(--or)"></i>в смете подрядчика</span></div></div>
+      <div style="display:grid;gap:16px"><figure class="panel" style="margin:0" aria-label="Пример реестра расхождений на условном объекте">
+ <div class="panel-hd"><span class="dots"><i></i><i></i><i></i></span><b>Реестр расхождений · ВОР vs смета</b><span class="badge">Демо · условный объект</span></div>
+ <table class="ptable"><thead><tr><th scope="col">Позиция</th><th scope="col" class="hide-s">По РД</th><th scope="col">В смете</th><th scope="col">Откл.</th></tr></thead><tbody><tr class='hl'><td>Арматура фундаментной плиты A500C</td><td class='hide-s'>32,2 т</td><td>36,5 т</td><td class='dv'>+13,4%</td></tr><tr class=''><td>Разработка грунта в отвал</td><td class='hide-s'>1 386 м³</td><td>1 520 м³</td><td class='dv'>+9,7%</td></tr><tr class=''><td>Утепление фасада минплитой</td><td class='hide-s'>1 462 м²</td><td>1 590 м²</td><td class='dv'>+8,8%</td></tr><tr class=''><td>Кладка наружных стен D500</td><td class='hide-s'>318,5 м³</td><td>342 м³</td><td class='dv'>+7,4%</td></tr></tbody></table>
+ <div class="panel-ft"><div><div class="sum">1,6 млн ₽</div></div><span>завышение объёмов<br>8 из 14 позиций &gt; 3%</span><span class="chk"><i>✓</i>Проверено инженером</span></div>
+</figure>
+       <div class="demo-note"><span>Все цифры условные: демонстрационный объект, не реальный заказ. <a class="link" href="media/primer-otcheta.pdf" target="_blank" rel="noopener" data-viewer="0">Отчёт</a> · <a class="link" href="media/demo-vor.xlsx" download>Excel-ведомость</a></span></div></div></div></div></section><section class='bg-grey' id='tiers'><div class='wrap'><div class='sec-head'><div><div class='eyebrow'>Тарифы</div><h2>Три уровня работы с документацией</h2><p class=lead>Начните с бесплатной диагностики — и переходите к комплексной проверке, когда увидите результат.</p></div><a class='btn btn-line' href='tarify/'>Все тарифы</a></div><div class='tiers'><div class='card tier '><span class='code'>START</span><h3>Первичная диагностика</h3><p>Проверка документов перед решением: стоит ли подписывать смету или акт и где основные риски.</p><ul class='items'><li><span>Проверка 10 листов вашего проекта</span><b>бесплатно</b></li><li><span>Оценка стоимости и срока</span><b>бесплатно</b></li><li><span>Проверка смет и КС-2</span><b>от 120 ₽ / позиция</b></li><li><span>Сравнение версий РД</span><b>от 500 ₽ / лист</b></li></ul><div class='res'>Результат: краткий реестр расхождений и рекомендация по дальнейшей проверке.</div><a class='btn btn-dark' href='#contact' data-service='free' data-goal='tier_start'>Запросить оценку</a></div><div class='card tier feat'><span class='code'>BUSINESS</span><h3>Комплексная проверка</h3><p>Полная проверка смет, ВОР, КС-2 и рабочей документации по объекту или этапу.</p><ul class='items'><li><span>Подсчёт объёмов и ВОР</span><b>от 1 200 ₽ / лист</b></li><li><span>Проверка смет и КС-2</span><b>от 120 ₽ / позиция</b></li><li><span>Ошибки в рабочей документации</span><b>от 700 ₽ / лист</b></li><li><span>Спецификации материалов</span><b>от 600 ₽ / лист</b></li><li><span>Исполнительная документация</span><b>от 450 ₽ / акт</b></li><li><span>Абонентское сопровождение ПТО (до 40 ч/мес)</span><b>65 000 ₽ / мес</b></li></ul><div class='res'>Результат: Excel-ведомость с листами и формулами, реестр замечаний, отчёт в PDF.</div><a class='btn btn-primary' href='#contact' data-service='vor' data-goal='tier_business'>Запросить оценку</a></div><div class='card tier '><span class='code'>INDUSTRIAL</span><h3>Промышленные объекты и ПНР</h3><p>Инженерная документация, электрика и документация ПНР для промышленных и нефтегазовых объектов.</p><ul class='items'><li><span>Проверка протоколов и отчётов подрядчика</span><b>по расчёту</b></li><li><span>Документация ПНР</span><b>по расчёту</b></li><li><span>Исполнительная документация</span><b>от 450 ₽ / акт</b></li><li><span>Excel-шаблон / автоматизация для ПТО</span><b>от 25 000 ₽</b></li></ul><div class='res'>Результат: протоколы, технический отчёт, программа ПНР, реестр замечаний к документации подрядчика.</div><a class='btn btn-dark' href='#contact' data-service='pnr' data-goal='tier_industrial'>Запросить оценку</a></div></div><p class='small muted' style='margin-top:18px'>Цены указаны «от» и взяты из действующего прайса. Итог зависит от сложности объекта, срочности и качества исходных данных — точную сумму и срок называем до начала работ и фиксируем в Задании к договору.</p></div></section><section class='bg-grey' id='free'><div class='wrap'><div class='sec-head'><div><div class='eyebrow'>Бесплатно</div><h2>Попробуйте до заказа</h2><p class=lead>Посмотрите, как выглядит наш результат, и проверьте нас на своём объекте — без оплаты и обязательств.</p></div></div><div class="free">
+  <div class="card hot">
+   <span class="badge" style="align-self:flex-start;background:rgba(240,120,24,.15);border-color:rgba(240,120,24,.4);color:#F6A35C">Без оплаты</span>
+   <h3>Проверим <em>10 листов</em> вашего проекта бесплатно</h3>
+   <ul class="list"><li>смета, КС-2, ВОР, РД или документация ПНР</li><li>покажем найденные ошибки и расхождения</li><li>NDA — до передачи документов</li><li>понравится — первый заказ со скидкой 20%</li></ul>
+   <div class="btns" style="margin-top:auto"><a class="btn btn-primary" href="#contact" data-service="free" data-goal="cta_free_block">Оставить заявку</a><a class="btn btn-line" href="https://wa.me/79224695653?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D1%83%2010%20%D0%BB%D0%B8%D1%81%D1%82%D0%BE%D0%B2.%20%D0%9E%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%3A%20" target="_blank" rel="noopener">WhatsApp</a></div>
+  </div>
+  <div class="card doc">
+   <a class="pv" href="media/primer-otcheta.pdf" target="_blank" rel="noopener" data-viewer="0"><img src="media/primer-otcheta.jpg" alt="Первая страница примера отчёта о проверке сметы и РД" loading="lazy" width="112" height="158"><div><span class="badge n">PDF · 3 страницы</span><h3>Пример отчёта о проверке сметы и РД</h3><p>Итог, ведомость объёмов со ссылками на листы, реестр замечаний. Условный объект.</p></div></a>
+   <a class="btn btn-line btn-sm" href="media/primer-otcheta.pdf" target="_blank" rel="noopener" data-viewer="0">Листать пример отчёта</a>
+  </div>
+  <div class="card doc">
+   <a class="pv" href="media/chek-list-ks2.pdf" target="_blank" rel="noopener"><img src="media/chek-list-ks2.jpg" alt="Чек-лист: 20 проверок КС-2 перед подписанием" loading="lazy" width="112" height="158"><div><span class="badge n">PDF · чек-лист</span><h3>20 проверок КС-2 перед подписанием</h3><p>Реквизиты, объёмы, расценки, коэффициенты, итоги. Распечатайте и проверяйте акты сами.</p></div></a>
+   <a class="btn btn-line btn-sm" href="media/chek-list-ks2.pdf" target="_blank" rel="noopener" download>Скачать чек-лист</a>
+  </div>
+ </div></div></section><section id='trust'><div class='wrap'><div class='sec-head'><div><div class='eyebrow'>Доверие</div><h2>Работаем официально — условия закреплены в договоре</h2><p class=lead>Ниже — не обещания, а пункты нашего типового договора и NDA. Проект договора отправим до начала работ.</p></div><a class='btn btn-line' href='about/#principles'>Порядок работы</a></div><div class='g3 trust'><div class='card'><div class='ic'><svg viewBox='0 0 24 24' width='22' height='22' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z'/><path d='M14 3v6h6M8 13h8M8 17h5'/></svg></div><h3>Работаем по договору</h3><p>Договор возмездного оказания услуг и Задание на каждый заказ: состав, срок, стоимость и формат результата.</p><span class='src'>Договор, п. 1.2</span></div><div class='card'><div class='ic'><svg viewBox='0 0 24 24' width='22' height='22' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><rect x='4' y='11' width='16' height='10' rx='2'/><path d='M8 11V7a4 4 0 0 1 8 0v4'/></svg></div><h3>NDA до передачи документов</h3><p>Документы используем только для вашего заказа. По запросу удаляем исходные данные после подписания акта.</p><span class='src'>NDA; Договор, п. 6.4</span></div><div class='card'><div class='ic'><svg viewBox='0 0 24 24' width='22' height='22' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M20 11a8 8 0 1 0-2.3 5.7'/><path d='M20 4v7h-7'/></svg></div><h3>Исправляем свои ошибки бесплатно</h3><p>Замечания, вызванные нашей ошибкой, устраняем без доплаты в течение 1–3 рабочих дней.</p><span class='src'>Договор, п. 4.3</span></div><div class='card'><div class='ic'><svg viewBox='0 0 24 24' width='22' height='22' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z'/><circle cx='12' cy='12' r='3'/></svg></div><h3>Каждую позицию проверяет инженер</h3><p>ИИ выполняет черновую работу. Все результаты до передачи проходят проверку инженером.</p><span class='src'>Договор, п. 2.4</span></div><div class='card'><div class='ic'><svg viewBox='0 0 24 24' width='22' height='22' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 3v18M5 21h14M6 7h12M6 7l-3 7a3 3 0 0 0 6 0zM18 7l-3 7a3 3 0 0 0 6 0z'/></svg></div><h3>Честные границы ответственности</h3><p>Результат — информационно-аналитический. Мы не проектировщик и не экспертиза; решения принимает заказчик.</p><span class='src'>Договор, пп. 1.3, 5.2–5.4</span></div><div class='card'><div class='ic'><svg viewBox='0 0 24 24' width='22' height='22' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z'/><path d='m9 12 2 2 4-4'/></svg></div><h3>ИИ без утечек данных</h3><p>Облачные и ИИ-сервисы — только с вашего согласия в Задании и без использования данных для обучения моделей.</p><span class='src'>Договор, п. 6.2</span></div></div></div></section><section class='bg-grey' id='prices'><div class='wrap'><div class='sec-head'><div><div class='eyebrow'>Цены</div><h2>Открытые цены</h2><p class=lead>Публикуем открыто, чтобы вы могли прикинуть бюджет до разговора. Точную цену называем за 2 часа по оглавлению комплекта.</p></div><a class='btn btn-line' href='tarify/'>Тарифы подробно</a></div><div class="tbl-wrap"><table class="tbl price-tbl"><thead><tr><th>Услуга</th><th>Срок</th><th>Стоимость</th></tr></thead><tbody><tr><td>Проверка 10 листов вашего проекта</td><td>для знакомства</td><td>бесплатно</td></tr><tr><td>Оценка стоимости и срока</td><td>за 2 часа</td><td>бесплатно</td></tr><tr><td>Подсчёт объёмов и ВОР<small>ВОР в Excel: у каждой позиции лист проекта и формула подсчёта.</small></td><td>3–5 дней на раздел</td><td>от 1 200 ₽ / лист</td></tr><tr><td>Проверка смет и КС-2<small>Сверка с рабочей документацией и реестр расхождений с суммой переплаты в рублях.</small></td><td>2–4 дня</td><td>от 120 ₽ / позиция</td></tr><tr><td>Ошибки в рабочей документации<small>Нестыковки между КЖ, АР, ОВ, ВК, ЭОМ — реестр замечаний для проектировщика.</small></td><td>3–5 дней</td><td>от 700 ₽ / лист</td></tr><tr><td>Спецификации материалов<small>Сводная ведомость по чертежам, сгруппированная под закупку.</small></td><td>2–3 дня</td><td>от 600 ₽ / лист</td></tr><tr><td>Сравнение версий РД<small>Что изменилось в «Изм.» и как это влияет на объёмы и стоимость.</small></td><td>1–3 дня</td><td>от 500 ₽ / лист</td></tr><tr><td>Исполнительная документация<small>АОСР и реестры по шаблону заказчика и требованиям технадзора.</small></td><td>от 2 дней</td><td>от 450 ₽ / акт</td></tr><tr><td>Документация ПНР<small>Протоколы по вашим данным, технический отчёт, программа ПНР по электрике и автоматике.</small></td><td>по объёму</td><td>по расчёту</td></tr><tr><td>Excel-шаблон / автоматизация для ПТО<small>Шаблоны и автоматизация расчётов под ваши процессы.</small></td><td>5–10 дней</td><td>от 25 000 ₽</td></tr><tr><td>Абонентское сопровождение ПТО (до 40 ч/мес)<small>Постоянная разгрузка ПТО: объёмы, проверки, исполнительная.</small></td><td>постоянно</td><td>65 000 ₽ / мес</td></tr></tbody></table></div><div class='terms'><span>Первый заказ −20%</span><span>Договор и акт</span><span>NDA до передачи документов</span><span>Предоплата 50%, остальное — после сдачи</span><span>Нашли нашу ошибку — исправим бесплатно</span></div></div></section><section id='video'><div class='wrap'><div class='sec-head'><div><div class='eyebrow'>Видео</div><h2>Коротко — в видео</h2><p class=lead>По 15–18 секунд: кто мы, как находим лишние объёмы и как готовим документацию ПНР.</p></div></div><div class='vids'><figure><video src='media/kto-my.mp4' poster='media/kto-my.jpg' controls playsinline preload='none' aria-label='Кто мы и как работаем'></video><figcaption>Кто мы и как работаем</figcaption></figure><figure><video src='media/razbor.mp4' poster='media/razbor.jpg' controls playsinline preload='none' aria-label='Откуда в смете лишние метры'></video><figcaption>Откуда в смете лишние метры</figcaption></figure><figure><video src='media/pnr.mp4' poster='media/pnr.jpg' controls playsinline preload='none' aria-label='Документация ПНР: от данных до техотчёта'></video><figcaption>Документация ПНР: от данных до техотчёта</figcaption></figure></div></div></section><section class='bg-grey' id='faq'><div class='wrap'><div class='sec-head'><div><div class='eyebrow'>FAQ</div><h2>Частые вопросы</h2></div></div><div class='faq'><details><summary>А если ИИ ошибётся?</summary><p>ИИ делает только черновик. Каждую позицию проверяет инженер, у каждой цифры — лист и формула. Замечания, вызванные нашей ошибкой, устраняем бесплатно — это закреплено в договоре.</p></details><details><summary>Как с конфиденциальностью?</summary><p>Подписываем NDA до передачи документов. Файлы используем только для вашего заказа, по запросу удаляем после подписания акта. Использование облачных и ИИ-сервисов согласуется в Задании.</p></details><details><summary>В каком виде присылать документы?</summary><p>PDF (лучше векторный), DWG, IFC, сканы, Excel-сметы. Для оценки достаточно оглавления комплекта.</p></details><details><summary>Сколько стоит и как платить?</summary><p>Цена — за листы, позиции или акты, см. тарифы. Работаем по договору: предоплата 50%, остальное — после подписания акта. Первый заказ −20%.</p></details><details><summary>Можно сначала попробовать?</summary><p>Да. Проверим 10 листов бесплатно — вы увидите формат и качество до заказа.</p></details><details><summary>Вы выезжаете на объект и проводите испытания ПНР?</summary><p>Нет. Мы работаем только с документами: вы присылаете данные измерений и испытаний, а мы оформляем протоколы, технический отчёт и программу ПНР, проверяем документы подрядчика. Испытания на объекте выполняет ваша бригада или лаборатория, она же подписывает протоколы.</p></details><details><summary>Ваш отчёт заменяет экспертизу или технадзор?</summary><p>Нет. Результат носит информационно-аналитический характер и предназначен для ваших специалистов. Мы не вносим изменения в проектную документацию и не выдаём заключений экспертизы; окончательные решения принимает заказчик.</p></details><details><summary>Как передать большой объём документов?</summary><p>Ссылкой на облако (Яндекс Диск, Mail.ru Облако, Google Drive) или архивом в WhatsApp, Telegram или на почту.</p></details><details><summary>Работаете с объектами в других регионах?</summary><p>Да. Работаем удалённо по всей России, в том числе с объектами нефтегаза и Крайнего Севера.</p></details><details><summary>Вы заменяете ПТО?</summary><p>Нет. Мы снимаем с ПТО рутину в пиковые моменты, чтобы ваши инженеры занимались площадкой.</p></details></div></div></section><section class="dark grid-bg" id="contact"><div class="wrap contact">
+ <div>
+  <div class="eyebrow">Заявка</div>
+  <h2>Пришлите задачу — назовём цену и срок за 2 часа</h2>
+  <p class="lead">Для знакомства проверим 10 листов бесплатно и без обязательств. Достаточно оглавления комплекта или фото нескольких листов.</p>
+  <div class="cinfo">
+   <a href="tel:+79224695653"><span class="ic"><svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2'/></svg></span><span><b>+7 922 469-56-53</b><span>Звонок</span></span></a>
+   <a href="https://wa.me/79224695653?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D1%83%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8%20%D0%BF%D0%BE%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8." target="_blank" rel="noopener"><span class="ic"><svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12z'/></svg></span><span><b>WhatsApp</b><span>Быстрее всего — ответим в течение 2 часов в рабочее время</span></span></a>
+   <a href="https://t.me/+79224695653" target="_blank" rel="noopener"><span class="ic"><svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='m22 2-7 20-4-9-9-4z'/><path d='M22 2 11 13'/></svg></span><span><b>Telegram</b><span>+7 922 469-56-53</span></span></a>
+   <a href="mailto:evgeniy_stepanov_1989@bk.ru"><span class="ic"><svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><rect x='3' y='5' width='18' height='14' rx='2'/><path d='m3 7 9 6 9-6'/></svg></span><span><b>evgeniy_stepanov_1989@bk.ru</b><span>Для документов и вложений</span></span></a>
+  </div>
+  <p class="small" style="color:#AEBBCB;margin-top:18px">Руководитель — Степанов Евгений Владимирович. NDA подписываем до передачи документов.</p>
+ </div>
+ <form class="form lead-form" novalidate aria-labelledby="contact-ft">
+  <h3 id="contact-ft">Заявка на оценку</h3>
+  <p class="small muted" style="margin:0">Поля со звёздочкой обязательны.</p>
+  <fieldset class="fld" style="border:0;padding:0;margin:16px 0 0"><legend style="font-weight:700;font-size:14px;margin-bottom:8px;padding:0">Что нужно сделать *</legend><div class="chips"><label><input type='radio' name='service' value='Бесплатная проверка 10 листов' data-key='free' checked><span>Бесплатная проверка 10 листов</span></label><label><input type='radio' name='service' value='Оценка стоимости' data-key='quote'><span>Оценка стоимости</span></label><label><input type='radio' name='service' value='Объёмы и ВОР' data-key='vor'><span>Объёмы и ВОР</span></label><label><input type='radio' name='service' value='Проверка сметы / КС-2' data-key='smeta'><span>Проверка сметы / КС-2</span></label><label><input type='radio' name='service' value='Ошибки в РД' data-key='rd'><span>Ошибки в РД</span></label><label><input type='radio' name='service' value='Спецификации' data-key='spec'><span>Спецификации</span></label><label><input type='radio' name='service' value='Сравнение версий РД' data-key='versions'><span>Сравнение версий РД</span></label><label><input type='radio' name='service' value='Исполнительная' data-key='isp'><span>Исполнительная</span></label><label><input type='radio' name='service' value='Документация ПНР' data-key='pnr'><span>Документация ПНР</span></label><label><input type='radio' name='service' value='Сопровождение ПТО' data-key='abon'><span>Сопровождение ПТО</span></label></div></fieldset>
+  <div class="fld"><label for="contact-obj">Объект и задача *</label><textarea id="contact-obj" name="object" rows="4" maxlength="1500" required aria-describedby="contact-obj-e" placeholder="Например: жилой дом, 9 этажей, КЖ и АР — 60 листов; проверить смету подрядчика на 120 позиций"></textarea><div class="err" id="contact-obj-e">Опишите объект и задачу (не короче 10 символов).</div></div>
+  <div class="row2">
+   <div class="fld"><label for="contact-dl">Желаемый срок <span class="opt">(необязательно)</span></label><input id="contact-dl" name="deadline" maxlength="100" placeholder="до 20 января"></div>
+   <div class="fld"><label for="contact-nm">Имя, компания <span class="opt">(необязательно)</span></label><input id="contact-nm" name="name" maxlength="100" autocomplete="organization"></div>
+  </div>
+  <div class="fld"><label for="contact-ct">Телефон, e-mail или Telegram для ответа *</label><input id="contact-ct" name="contact" maxlength="120" required autocomplete="tel" inputmode="text" aria-describedby="contact-ct-e" placeholder="+7 900 000-00-00"><div class="err" id="contact-ct-e">Укажите, как с вами связаться.</div></div>
+  <div class="hp" aria-hidden="true"><label for="contact-ws">Не заполняйте это поле</label><input id="contact-ws" name="website" tabindex="-1" autocomplete="off"></div>
+  <label class="consent"><input type="checkbox" name="consent" required> <span>Согласен с <a class="link" href="privacy/" target="_blank" rel="noopener">политикой конфиденциальности</a> и обработкой указанных данных для ответа на заявку.</span></label>
+  <div class="send">
+   <button class="btn btn-primary btn-block" type="submit">Отправить заявку в WhatsApp</button>
+   <div class="alt"><button class="btn btn-tg btn-sm" type="button" data-send="tg">Telegram</button><button class="btn btn-line btn-sm" type="button" data-send="mail">E-mail</button></div>
+  </div>
+  <div class="fstatus" role="status" aria-live="polite"></div>
+  <p class="fnote">Сайт не хранит ваши данные: заявка открывается в выбранном мессенджере или почте с готовым текстом. Файлы проекта удобнее отправить следующим сообщением или ссылкой на облако.</p>
+ </form>
+</div></section></main><footer class="ftr"><div class="wrap">
+ <div class="cols">
+  <div><a class="logo" href="./"><span class="mk"><span>PS</span></span><span><b>PROSTEPANOV</b><small>Engineering AI</small></span></a>
+   <p style="margin-top:18px;max-width:320px">Инженерный контроль документации: сметы, ВОР, КС-2, РД и документация ПНР. Кемерово — работаем удалённо по всей России.</p></div>
+  <div><h4>Услуги</h4><ul><li><a href='smety-vor/'>Проверка смет и ВОР</a></li><li><a href='ks2/'>Проверка КС-2</a></li><li><a href='rd/'>Инженерная документация и РД</a></li><li><a href='pnr/'>Электрика и документация ПНР</a></li><li><a href='industrial/'>Промышленные и нефтегазовые объекты</a></li></ul></div>
+  <div><h4>Компания</h4><ul><li><a href='cases/'>Кейсы и примеры</a></li><li><a href='tarify/'>Тарифы</a></li><li><a href='about/'>О компании</a></li><li><a href='contacts/'>Контакты</a></li><li><a href="privacy/">Политика конфиденциальности</a></li></ul></div>
+  <div><h4>Связь</h4><ul><li><a href="tel:+79224695653">+7 922 469-56-53</a></li><li><a href="https://wa.me/79224695653?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D1%83%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8%20%D0%BF%D0%BE%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8." target="_blank" rel="noopener">WhatsApp</a> · <a href="https://t.me/+79224695653" target="_blank" rel="noopener">Telegram</a></li><li><a href="mailto:evgeniy_stepanov_1989@bk.ru">evgeniy_stepanov_1989@bk.ru</a></li><li>Руководитель — Степанов Евгений Владимирович</li></ul></div>
+ </div>
+ <div class="bot"><span>© <span id="year">2026</span> PROSTEPANOV ENGINEERING AI · Кемерово</span><span>Демонстрационные материалы на сайте выполнены на условных объектах и не являются результатами реальных заказов.</span></div>
+</div></footer>
+<div class="mbar"><a class="btn btn-wa" href="https://wa.me/79224695653?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D1%83%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8%20%D0%BF%D0%BE%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D0%B8." target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-primary" href="#free" data-goal="cta_free_mbar">10 листов бесплатно</a></div>
+<div class="cookie" id="cookie" role="dialog" aria-label="Уведомление о cookie"><span>Сайт использует Яндекс Метрику (cookie) для статистики посещений. <a href="privacy/">Подробнее</a></span><button class="btn btn-primary btn-sm" type="button">Понятно</button></div>
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Пример отчёта — просмотр" data-pages='["media/report/p1.jpg","media/report/p2.jpg","media/report/p3.jpg"]'>
+ <div class="vt"><b>Пример отчёта · демонстрационный объект</b><span class="pg">1 / 3</span><button class="vb vzoom" type="button" aria-label="Увеличить или уменьшить">⤢</button><a class="vb hide-s" href="media/primer-otcheta.pdf" download aria-label="Скачать PDF" data-goal="open_pdf">⇩</a><button class="vb vclose" type="button" aria-label="Закрыть просмотр">✕</button></div>
+ <div class="vs"><img src="" alt="" width="1588" height="2246"></div>
+ <button class="nav2 prev" type="button" aria-label="Предыдущая страница">‹</button><button class="nav2 next" type="button" aria-label="Следующая страница">›</button>
+ <div class="thumbs"><button type='button' aria-label='Страница 1'><img src='media/primer-p1.jpg' alt='' width='56' height='79' loading='lazy'></button><button type='button' aria-label='Страница 2'><img src='media/primer-p2.jpg' alt='' width='56' height='79' loading='lazy'></button><button type='button' aria-label='Страница 3'><img src='media/primer-p3.jpg' alt='' width='56' height='79' loading='lazy'></button></div>
+</div></body></html>
