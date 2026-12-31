@@ -71,7 +71,8 @@ def header(R, cur):
   <div class="dd"><button type="button" aria-expanded="false" aria-controls="dd-services">Услуги</button><div class="dd-menu" id="dd-services">{dd}</div></div>
   {nav}
  </nav>
- <a class="btn btn-primary btn-sm cta" href="{R}#free" data-goal="cta_free_header">Проверить 10 листов бесплатно</a>
+ <a class="hphone" href="tel:+{PHONE}" data-goal="click_phone_header" aria-label="Позвонить: {PHONE_H}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>{PHONE_H}</span></a>
+ <a class="btn btn-primary btn-sm cta" href="{R}#free" data-goal="cta_free_header"><span class="cl">Проверить </span>10 листов бесплатно</a>
  <button class="theme-btn" type="button" aria-pressed="false" aria-label="Включить тёмную тему" title="Светлая / тёмная тема"><svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
  <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Открыть меню"><span></span></button>
 </div></header>
@@ -407,6 +408,7 @@ def p_home():
   <h1>Инженерный контроль.<br>Точность в&nbsp;цифрах. <em>Защита бюджета.</em></h1>
   <p class="lead">Проверяем сметы, объёмы работ, КС-2 и рабочую документацию. Готовим техническую документацию ПНР для строительных и промышленных объектов.</p>
   <div class="btns"><a class="btn btn-primary" href="#diag" data-goal="cta_free_hero">Проверить 10 листов бесплатно</a><a class="btn btn-line" href="media/primer-otcheta.pdf" target="_blank" rel="noopener" data-viewer="0" data-goal="cta_report_hero">Посмотреть пример отчёта</a></div>
+  <p class="offer"><b>Первый заказ — скидка 20%</b><span>NDA до передачи документов · цена и срок за 2 часа</span></p>
  </div>
 
 </div></section>"""
