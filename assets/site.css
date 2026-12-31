@@ -585,8 +585,8 @@ a.svc:hover{border-color:var(--navy);box-shadow:0 14px 40px rgba(20,43,70,.12);t
 }
 /* hero v5: отдалённый план — сцена целиком, мягко растворяется в фоне */
 @media(min-width:981px){
- .hero2 .photo{width:66%;right:0;background:url(../media/hero-engineer.webp) right bottom/auto 90% no-repeat;-webkit-mask-image:none;mask-image:none}
+ .hero2 .photo{width:66%;right:0;background:url(../media/hero-engineer.webp) right bottom/auto 100% no-repeat;-webkit-mask-image:none;mask-image:none}
  .hero2 .bgimg{opacity:.35}
  .hero2::before{background:linear-gradient(90deg,#0B1829 0%,rgba(11,24,41,.92) 34%,rgba(11,24,41,.2) 55%,rgba(11,24,41,0) 70%)}
 }
-@media(min-width:981px) and (max-width:1250px){.hero2 .photo{opacity:.6}.hero2::before{background:linear-gradient(90deg,#0B1829 0%,rgba(11,24,41,.9) 45%,rgba(11,24,41,.3) 75%,rgba(11,24,41,.1) 100%)}}
+@media(min-width:981px) and (max-width:1250px){.hero2 .photo{background-size:auto 90%}}
