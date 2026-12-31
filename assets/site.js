@@ -157,7 +157,7 @@
       var s = text();
       copy(s).then(function () { say('Текст заявки скопирован. В Telegram вставьте его в чат (удерживайте поле ввода → «Вставить»).', 'ok'); })
         .catch(function () { say('Откройте Telegram и напишите нам: ' + (C.phoneHuman || ''), 'ok'); });
-      done('telegram'); open(C.telegram || 'https://t.me/+79224695653');
+      done('telegram'); open(C.telegram || 'https://t.me/evgeniy70st');
     });
     if (em) em.addEventListener('click', function () {
       if (!check() || !guard()) return;

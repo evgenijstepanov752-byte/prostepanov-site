@@ -11,6 +11,6 @@ window.PS_CONFIG = {
 
   phone: '79224695653',              // для WhatsApp и звонка, без +
   phoneHuman: '+7 922 469-56-53',
-  telegram: 'https://t.me/+79224695653', // можно заменить на https://t.me/ваш_username
+  telegram: 'https://t.me/evgeniy70st',
   email: 'evgeniy_stepanov_1989@bk.ru'
 };

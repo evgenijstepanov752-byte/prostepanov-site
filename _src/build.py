@@ -10,7 +10,8 @@ BASE = "https://evgenijstepanov752-byte.github.io/prostepanov-site/"
 D = json.load(open(os.path.join(ROOT, "data/prices.json"), encoding="utf-8"))
 SV = {s["key"]: s for s in D["services"]}
 PHONE, PHONE_H, EMAIL = "79224695653", "+7 922 469-56-53", "evgeniy_stepanov_1989@bk.ru"
-TG = "https://t.me/+79224695653"
+TG = "https://t.me/evgeniy70st"
+TG_H = "@evgeniy70st"
 BOSS = "Степанов Евгений Владимирович"
 VER = datetime.date.today().strftime("%Y%m%d")
 e = html.escape
@@ -139,7 +140,7 @@ def head(R, path, title, desc, ld=None, robots="index,follow"):
 ORG = {"@context": "https://schema.org", "@type": "ProfessionalService", "name": "PROSTEPANOV ENGINEERING AI", "url": BASE,
        "image": BASE + "media/og.jpg", "telephone": "+" + PHONE, "email": EMAIL,
        "address": {"@type": "PostalAddress", "addressLocality": "Кемерово", "addressCountry": "RU"},
-       "areaServed": "RU", "founder": {"@type": "Person", "name": BOSS},
+       "areaServed": "RU", "sameAs": [TG], "founder": {"@type": "Person", "name": BOSS},
        "description": "Проверка смет, ВОР, КС-2 и рабочей документации; техническая документация ПНР по данным заказчика."}
 
 def crumbs_ld(items):
@@ -173,7 +174,7 @@ def form_block(R, title="Пришлите задачу — назовём цен
   <div class="cinfo">
    <a href="tel:+{PHONE}"><span class="ic">{ico('phone',20)}</span><span><b>{PHONE_H}</b><span>Звонок</span></span></a>
    <a href="{WA_HELLO}" target="_blank" rel="noopener"><span class="ic">{ico('chat',20)}</span><span><b>WhatsApp</b><span>Быстрее всего — ответим в течение 2 часов в рабочее время</span></span></a>
-   <a href="{TG}" target="_blank" rel="noopener"><span class="ic">{ico('send',20)}</span><span><b>Telegram</b><span>{PHONE_H}</span></span></a>
+   <a href="{TG}" target="_blank" rel="noopener"><span class="ic">{ico('send',20)}</span><span><b>Telegram</b><span>{TG_H}</span></span></a>
    <a href="mailto:{EMAIL}"><span class="ic">{ico('mail',20)}</span><span><b>{EMAIL}</b><span>Для документов и вложений</span></span></a>
   </div>
   <p class="small" style="color:#AEBBCB;margin-top:18px">Руководитель — {BOSS}. NDA подписываем до передачи документов.</p>
@@ -647,7 +648,7 @@ def p_contacts():
     R = "../"; s = "contacts"
     body = page_hero(R, [("Главная",""),("Контакты",None)], "Контакты", "Контакты",
        "Быстрее всего — WhatsApp: ответим в течение 2 часов в рабочее время. Для больших комплектов — почта или ссылка на облако.", False)
-    cards = [("phone","Телефон",PHONE_H,f"tel:+{PHONE}","Звонок"),("chat","WhatsApp",PHONE_H,WA_HELLO,"Сообщения и файлы"),("send","Telegram",PHONE_H,TG,"Сообщения и файлы"),("mail","E-mail",EMAIL,f"mailto:{EMAIL}","Документы и вложения")]
+    cards = [("phone","Телефон",PHONE_H,f"tel:+{PHONE}","Звонок"),("chat","WhatsApp",PHONE_H,WA_HELLO,"Сообщения и файлы"),("send","Telegram",TG_H,TG,"Сообщения и файлы"),("mail","E-mail",EMAIL,f"mailto:{EMAIL}","Документы и вложения")]
     body += sec("<h2 class='sr'>Способы связи</h2><div class='g4'>" + "".join(f"<a class='card svc' href='{h}'{' target=_blank rel=noopener' if h.startswith('http') else ''}><span class='ic'>{ico(i,26)}</span><h3>{t}</h3><p style='font-family:var(--mono);font-size:14.5px;color:var(--text);word-break:break-all'>{v}</p><span class='meta'><span class='muted'>{n}</span><span class='go'>Написать</span></span></a>" for i,t,v,h,n in cards) + "</div>" +
        f"""<div class="g3" style="margin-top:20px"><div class="callout"><b>Руководитель</b><p>{BOSS}</p></div><div class="callout"><b>Город</b><p>Кемерово (UTC+7). Работаем удалённо по всей России.</p></div><div class="callout"><b>Реквизиты</b><p>Указываются в договоре; направим по запросу вместе с проектом договора и NDA.</p></div></div>""")
     body += form_block(R, sid="form")
