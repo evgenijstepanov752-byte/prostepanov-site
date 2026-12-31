@@ -1,3 +1,4 @@
+import re
 #!/usr/bin/env python3
 """Генератор сайта PROSTEPANOV ENGINEERING AI.
 Запуск из корня репозитория:  python3 _src/build.py
@@ -85,13 +86,13 @@ def footer(R):
  <div class="cols">
   <div><a class="logo" href="{R or './'}"><span class="mk"><span>PS</span></span><span><b>PROSTEPANOV</b><small>Engineering AI</small></span></a>
    <p style="margin-top:18px;max-width:320px">Инженерный контроль документации: сметы, ВОР, КС-2, РД и документация ПНР. Кемерово — работаем удалённо по всей России.</p></div>
-  <div><h4>Услуги</h4><ul>{serv}</ul></div>
-  <div><h4>Компания</h4><ul>{comp}<li><a href="{R}privacy/">Политика конфиденциальности</a></li></ul></div>
-  <div><h4>Связь</h4><ul><li><a href="tel:+{PHONE}">{PHONE_H}</a></li><li><a href="{WA_HELLO}" target="_blank" rel="noopener">WhatsApp</a> · <a href="{TG}" target="_blank" rel="noopener">Telegram</a></li><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li>Руководитель — {BOSS}</li></ul></div>
+  <div><h2 class='fh'>Услуги</h2><ul>{serv}</ul></div>
+  <div><h2 class='fh'>Компания</h2><ul>{comp}<li><a href="{R}privacy/">Политика конфиденциальности</a></li></ul></div>
+  <div><h2 class='fh'>Связь</h2><ul><li><a href="tel:+{PHONE}">{PHONE_H}</a></li><li><a href="{WA_HELLO}" target="_blank" rel="noopener">WhatsApp</a> · <a href="{TG}" target="_blank" rel="noopener">Telegram</a></li><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li>Руководитель — {BOSS}</li></ul></div>
  </div>
  <div class="bot"><span>© <span id="year">2026</span> PROSTEPANOV ENGINEERING AI · Кемерово</span><span>Демонстрационные материалы на сайте выполнены на условных объектах и не являются результатами реальных заказов.</span></div>
 </div></footer>
-<div class="mbar"><a class="btn btn-wa" href="{WA_HELLO}" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-primary" href="{R}#free" data-goal="cta_free_mbar">10 листов бесплатно</a></div>
+<nav class="mbar" aria-label="Быстрая связь"><a class="btn btn-wa" href="{WA_HELLO}" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-primary" href="{R}#free" data-goal="cta_free_mbar">10 листов бесплатно</a></nav>
 <div class="cookie" id="cookie" role="dialog" aria-label="Уведомление о cookie"><span>Сайт использует Яндекс Метрику (cookie) для статистики посещений. <a href="{R}privacy/">Подробнее</a></span><button class="btn btn-primary btn-sm" type="button">Понятно</button></div>
 <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Пример отчёта — просмотр" data-pages='["{R}media/report/p1.jpg","{R}media/report/p2.jpg","{R}media/report/p3.jpg"]'>
  <div class="vt"><b>Пример отчёта · демонстрационный объект</b><span class="pg">1 / 3</span><button class="vb vzoom" type="button" aria-label="Увеличить или уменьшить">⤢</button><a class="vb hide-s" href="{R}media/primer-otcheta.pdf" download aria-label="Скачать PDF" data-goal="open_pdf">⇩</a><button class="vb vclose" type="button" aria-label="Закрыть просмотр">✕</button></div>
@@ -155,7 +156,7 @@ def price_rows(keys):
 def price_table(keys, free=False, cap=None):
     fr = "".join(f"<tr><td>{e(f['name'])}</td><td>{e(f['term'])}</td><td>{e(f['price'])}</td></tr>" for f in D["free"]) if free else ""
     c = f"<caption>{cap}</caption>" if cap else ""
-    return f"""<div class="tbl-wrap"><table class="tbl price-tbl">{c}<thead><tr><th>Услуга</th><th>Срок</th><th>Стоимость</th></tr></thead><tbody>{fr}{price_rows(keys)}</tbody></table></div>"""
+    return f"""<div class="tbl-wrap" tabindex="0" role="region" aria-label="TBLLABEL"><table class="tbl price-tbl">{c}<thead><tr><th>Услуга</th><th>Срок</th><th>Стоимость</th></tr></thead><tbody>{fr}{price_rows(keys)}</tbody></table></div>"""
 
 def terms():
     return "<div class='terms'>" + "".join(f"<span>{e(t)}</span>" for t in D["terms"]) + "</div>"
@@ -202,6 +203,12 @@ def cta_band(R, h="Проверим 10 листов вашего проекта 
     return f"""<section class="cta-band"><div class="wrap"><div><h2>{h}</h2><p>{p}</p></div><a class="btn btn-dark" href="#contact" data-service="free" data-goal="cta_free_band">Отправить документы на проверку</a></div></section>"""
 
 def page(R, path, title, desc, cur, body, ld=None, robots="index,follow"):
+    _n = [0]
+    def _lab(m):
+        _n[0] += 1
+        cap = re.search(r"<caption>(.*?)</caption>", body[m.end():m.end()+600])
+        return m.group(0).replace("TBLLABEL", (re.sub('<[^>]+>','',cap.group(1)) if cap else ("Стоимость услуг" if "price-tbl" in body[m.end():m.end()+200] else "Таблица")) + (f", часть {_n[0]}" if _n[0] > 1 else ""))
+    body = re.sub(r"aria-label=['\"]TBLLABEL['\"]", _lab, body)
     return head(R, path, title, desc, ld, robots) + header(R, cur) + "<main id='main'>" + body + "</main>" + footer(R) + "</body></html>"
 
 # ---------- reusable visuals ----------
@@ -257,7 +264,7 @@ REMARKS = [(1,"КЖ-07 / АР-06","Проём 1200×2100 в стене по ос
 def remarks_table(n=None):
     rr = REMARKS[:n] if n else REMARKS
     rows = "".join(f"<tr><td class='n'>{a}</td><td style='white-space:nowrap'>{b}</td><td>{c}</td><td><span class='sev {s}'>{d}</span></td><td>{f}</td><td>{g}</td></tr>" for a,b,c,d,s,f,g in rr)
-    return f"<div class='tbl-wrap'><table class='tbl'><caption>Реестр замечаний к РД · демонстрационный объект</caption><thead><tr><th class='n'>№</th><th>Лист</th><th>Суть замечания</th><th>Важность</th><th>Если не исправить</th><th>Что сделать</th></tr></thead><tbody>{rows}</tbody></table></div>"
+    return f"<div class='tbl-wrap' tabindex='0' role='region' aria-label='TBLLABEL'><table class='tbl'><caption>Реестр замечаний к РД · демонстрационный объект</caption><thead><tr><th class='n'>№</th><th>Лист</th><th>Суть замечания</th><th>Важность</th><th>Если не исправить</th><th>Что сделать</th></tr></thead><tbody>{rows}</tbody></table></div>"
 
 VOR = [(1,"Разработка грунта экскаватором в отвал","м³",1386,"КЖ-02","(24,6+2·1,0)×(18,2+2·1,0)×2,58 = 1386",1520,620),
  (2,"Песчаная подготовка t=100 мм","м³",53.7,"КЖ-02","26,6×20,2×0,10 = 53,7",54,1850),
@@ -284,7 +291,7 @@ def vor_table(ids=None):
         hl = " class='hl'" if dv > .03 else ""
         rows += f"<tr{hl}><td class='n'>{no}</td><td>{name}<span class='f'>{how}</span></td><td>{u}</td><td class='n'>{fnum(d)}</td><td>{src}</td><td class='n'>{fnum(g)}</td><td class='n{' dv' if dv>.03 else ''}'>{'+' if dv>0 else ''}{fnum(round(dv*100,1))}%</td><td class='n'>{(fnum(round(over))+' ₽') if over else '—'}</td></tr>"
     foot = f"<tfoot><tr><td></td><td colspan='6'>Итого завышение по 14 позициям</td><td class='n'>{fnum(round(tot))} ₽</td></tr></tfoot>" if not ids else ""
-    return f"<div class='tbl-wrap'><table class='tbl'><caption>Ведомость объёмов и сверка со сметой подрядчика · демонстрационный объект</caption><thead><tr><th class='n'>№</th><th>Наименование / как посчитано</th><th>Ед.</th><th class='n'>По РД</th><th>Лист</th><th class='n'>В смете</th><th class='n'>Откл.</th><th class='n'>Переплата</th></tr></thead><tbody>{rows}</tbody>{foot}</table></div>"
+    return f"<div class='tbl-wrap' tabindex='0' role='region' aria-label='TBLLABEL'><table class='tbl'><caption>Ведомость объёмов и сверка со сметой подрядчика · демонстрационный объект</caption><thead><tr><th class='n'>№</th><th>Наименование / как посчитано</th><th>Ед.</th><th class='n'>По РД</th><th>Лист</th><th class='n'>В смете</th><th class='n'>Откл.</th><th class='n'>Переплата</th></tr></thead><tbody>{rows}</tbody>{foot}</table></div>"
 
 def docs_block(R):
     return f"""<div class="free">
@@ -353,7 +360,7 @@ def services_cards(R):
             "pnr":"По вашим данным измерений оформляем протоколы, технический отчёт и программу ПНР. Проверяем документы подрядчика.",
             "industrial":"Цеха, котельные, кустовые площадки, УКПГ, ДНС, объекты Крайнего Севера — полный комплект документации."}
     return "<div class='g3'>" + "".join(f"<a class='card svc' href='{R}{s}/'><span class='ic'>{ico(i,28)}</span><h3>{t}</h3><p>{desc[s]}</p><span class='meta'><b>{prices[s]}</b><span class='go'>Подробнее</span></span></a>" for s,t,_,i in SERVICES_NAV) + \
-        f"<a class='card svc' href='{R}cases/' style='background:var(--grey)'><span class='ic'>{ico('eye',28)}</span><h3>Кейсы и примеры работ</h3><p>Пример отчёта, Excel-ведомость, реестр замечаний и проверка чертежей на демонстрационном объекте.</p><span class='meta'><b>PDF · XLSX</b><span class='go'>Смотреть</span></span></a></div>"
+        f"<a class='card svc' href='{R}cases/' style='background:var(--surface2)'><span class='ic'>{ico('eye',28)}</span><h3>Кейсы и примеры работ</h3><p>Пример отчёта, Excel-ведомость, реестр замечаний и проверка чертежей на демонстрационном объекте.</p><span class='meta'><b>PDF · XLSX</b><span class='go'>Смотреть</span></span></a></div>"
 
 OBJS = [("home","Жилые здания","Многоквартирные и малоэтажные дома, реконструкция и капремонт."),
  ("build","Общественные и нежилые","Офисы, торговля, школы, детские сады, больницы, спорт, административные здания."),
@@ -460,7 +467,7 @@ def p_home():
     body = hero + kstrip + services + why + diag + objs + founder + case + tiers + free + trust + prices + vid + faq + form_block(R)
     return page(R, "", "PROSTEPANOV ENGINEERING AI — проверка смет, ВОР, КС-2, РД и документация ПНР",
                 "Инженерный контроль документации: проверка смет, ВОР, КС-2 и рабочей документации, техническая документация ПНР. ИИ + проверка инженером. Кемерово, работаем по всей России. 10 листов — бесплатно.",
-                "home", body, [faq_ld()])
+                "home", body, [faq_ld()]).replace('<link rel="preload" href="assets/fonts', '<link rel="preload" as="image" href="media/hero-engineer.webp" media="(min-width: 981px)">\n<link rel="preload" as="image" href="media/hero-engineer.jpg" media="(max-width: 980px)">\n<link rel="preload" href="assets/fonts', 1)
 
 def p_smety():
     R = "../"; s = "smety-vor"
@@ -563,7 +570,7 @@ def p_cases():
     tabs = [("report","PDF-отчёт"),("vor","Excel-ведомость"),("remarks","Реестр замечаний"),("drawings","Проверка чертежей"),("calc","Расчёт объёмов")]
     tl = "".join(f"<button role='tab' id='t-{k}' aria-controls='p-{k}' aria-selected='{'true' if i==0 else 'false'}' tabindex='{0 if i==0 else -1}' data-hash='{k}'>{t}</button>" for i,(k,t) in enumerate(tabs))
     P = {}
-    P["report"] = f"""<div class="g2" style="gap:40px;align-items:start"><div><h3 style="font-size:26px;margin-bottom:12px">Отчёт о проверке сметы и РД</h3><p class="muted">Документ для руководителя: итог проверки, главные находки, рекомендации, полная ведомость объёмов и реестр замечаний. 3 страницы A4.</p>
+    P["report"] = f"""<div class="g2" style="gap:40px;align-items:start"><div><h2 style="font-size:26px;margin-bottom:12px">Отчёт о проверке сметы и РД</h2><p class="muted">Документ для руководителя: итог проверки, главные находки, рекомендации, полная ведомость объёмов и реестр замечаний. 3 страницы A4.</p>
       <ul class="list"><li>Итог: 1,6 млн ₽ завышения, 8 из 14 позиций с отклонением &gt; 3%</li><li>6 замечаний к РД, 2 критичных</li><li>Рекомендации заказчику по каждому шагу</li></ul>
       <div class="btns" style="margin-top:20px"><a class="btn btn-dark" href="{R}media/primer-otcheta.pdf" target="_blank" rel="noopener" data-viewer="0">Листать отчёт</a><a class="btn btn-line" href="{R}media/primer-otcheta.pdf" download>Скачать</a></div></div>
       <div class="pages3">{''.join(f"<a href='{R}media/primer-otcheta.pdf#page={i}' target='_blank' rel='noopener' data-viewer='{i-1}'><img src='{R}media/primer-p{i}.jpg' alt='Страница {i} примера отчёта' loading='lazy' width='397' height='562'><span>Стр. {i}</span></a>" for i in (1,2,3))}</div></div>"""
@@ -571,7 +578,7 @@ def p_cases():
     P["remarks"] = remarks_table() + "<p class='small muted' style='margin-top:12px'>Важность: критично — работы встанут или потребуется переделка; высокая — ошибка в закупке и стоимости; средняя и низкая — уточнения без остановки работ.</p>"
     P["drawings"] = f"<div class='g2' style='gap:40px;align-items:center'><div><h3 style='font-size:26px;margin-bottom:12px'>Сопоставление разделов АР и КЖ</h3><p class='muted'>Сравниваем листы разных разделов и отмечаем расхождения на чертеже. Каждое замечание получает номер, важность, последствия и предложение — и попадает в реестр.</p></div>{drawing_check_svg()}</div>"
     P["calc"] = f"""<div class="g2" style="gap:40px;align-items:start">{WALL_SVG}<div><h3 style="font-size:26px;margin-bottom:12px">Формулы подсчёта</h3>
-      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Позиция</th><th>Формула</th><th class="n">Итог</th></tr></thead><tbody>
+      <div class="tbl-wrap" tabindex="0" role="region" aria-label="TBLLABEL"><table class="tbl"><thead><tr><th>Позиция</th><th>Формула</th><th class="n">Итог</th></tr></thead><tbody>
       <tr><td>Разработка грунта</td><td class="mono small">(24,6+2·1,0)×(18,2+2·1,0)×2,58</td><td class="n">1 386 м³</td></tr>
       <tr><td>Фундаментная плита B25</td><td class="mono small">24,6×18,2×0,60</td><td class="n">268,6 м³</td></tr>
       <tr><td>Перекрытия B25 t=200</td><td class="mono small">5×(24,6×18,2−7,6)×0,20</td><td class="n">440,1 м³</td></tr>
@@ -641,7 +648,7 @@ def p_contacts():
     body = page_hero(R, [("Главная",""),("Контакты",None)], "Контакты", "Контакты",
        "Быстрее всего — WhatsApp: ответим в течение 2 часов в рабочее время. Для больших комплектов — почта или ссылка на облако.", False)
     cards = [("phone","Телефон",PHONE_H,f"tel:+{PHONE}","Звонок"),("chat","WhatsApp",PHONE_H,WA_HELLO,"Сообщения и файлы"),("send","Telegram",PHONE_H,TG,"Сообщения и файлы"),("mail","E-mail",EMAIL,f"mailto:{EMAIL}","Документы и вложения")]
-    body += sec("<div class='g4'>" + "".join(f"<a class='card svc' href='{h}'{' target=_blank rel=noopener' if h.startswith('http') else ''}><span class='ic'>{ico(i,26)}</span><h3>{t}</h3><p style='font-family:var(--mono);font-size:14.5px;color:var(--ink);word-break:break-all'>{v}</p><span class='meta'><span class='muted'>{n}</span><span class='go'>Написать</span></span></a>" for i,t,v,h,n in cards) + "</div>" +
+    body += sec("<h2 class='sr'>Способы связи</h2><div class='g4'>" + "".join(f"<a class='card svc' href='{h}'{' target=_blank rel=noopener' if h.startswith('http') else ''}><span class='ic'>{ico(i,26)}</span><h3>{t}</h3><p style='font-family:var(--mono);font-size:14.5px;color:var(--text);word-break:break-all'>{v}</p><span class='meta'><span class='muted'>{n}</span><span class='go'>Написать</span></span></a>" for i,t,v,h,n in cards) + "</div>" +
        f"""<div class="g3" style="margin-top:20px"><div class="callout"><b>Руководитель</b><p>{BOSS}</p></div><div class="callout"><b>Город</b><p>Кемерово (UTC+7). Работаем удалённо по всей России.</p></div><div class="callout"><b>Реквизиты</b><p>Указываются в договоре; направим по запросу вместе с проектом договора и NDA.</p></div></div>""")
     body += form_block(R, sid="form")
     return page(R, s+"/", "Контакты — PROSTEPANOV ENGINEERING AI",

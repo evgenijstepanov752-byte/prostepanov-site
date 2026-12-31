@@ -394,7 +394,7 @@ a.svc:hover{border-color:var(--navy);box-shadow:0 14px 40px rgba(20,43,70,.12);t
 .ftr{background:var(--navy2);color:#AEBBCB;padding:64px 0 28px;font-size:14.5px}
 .ftr .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px}
 @media(max-width:900px){.ftr .cols{grid-template-columns:1fr 1fr}}@media(max-width:520px){.ftr .cols{grid-template-columns:1fr}}
-.ftr h4{color:#fff;font:600 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+.ftr h4,.ftr .fh{color:#fff;font:600 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
 .ftr a{text-decoration:none;color:#DCE3EC}.ftr a:hover{color:var(--or)}
 .ftr ul{list-style:none;padding:0;margin:0}.ftr li{margin:9px 0}
 .ftr .logo b{color:#fff}.ftr .logo .mk{background:#fff;color:var(--navy)}
@@ -590,3 +590,22 @@ a.svc:hover{border-color:var(--navy);box-shadow:0 14px 40px rgba(20,43,70,.12);t
  .hero2::before{background:linear-gradient(90deg,#0B1829 0%,rgba(11,24,41,.92) 34%,rgba(11,24,41,.2) 55%,rgba(11,24,41,0) 70%)}
 }
 @media(min-width:981px) and (max-width:1250px){.hero2 .photo{background-size:auto 90%}}
+/* ===== audit fixes 31.12 ===== */
+.cinfo b,.cinfo span{overflow-wrap:anywhere}
+.tbl td small{overflow-wrap:anywhere}
+.tbl-wrap:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.calc .g,.g{color:#146B37}
+.sev.s2{background:#B4530A}
+.nf b{color:#C25E0C}
+@media(max-width:600px){.badge{font-size:11.5px}.sev{font-size:12px}.kstrip .note{font-size:12px;line-height:1.5}.kstrip .note a{display:inline-block;padding:8px 0}}
+[data-theme=dark]{--bad:#FF7B72;--ok:#5FD08F}
+[data-theme=dark] .calc .g,[data-theme=dark] .g{color:#5FD08F}
+[data-theme=dark] .tier .items li b,[data-theme=dark] .svc .meta .go,[data-theme=dark] .tabs button[aria-selected=true],[data-theme=dark] .tabs button:hover{color:#E6ECF3}
+[data-theme=dark] .nf b{color:#F6A35C}
+.tbl tr.hl .f{color:#56616F}
+.sev.s4{background:#5F6B7A}
+[data-theme=dark] .price-tbl td:last-child{color:#F6A35C}
+[data-theme=dark] .price-tbl tr{border-color:var(--line)}
+@media(max-width:360px){.badge{white-space:normal;line-height:1.25}}
+@media(max-width:980px){.hero2 .bgimg{display:none}}
+@media(max-width:980px){.hero2 .wrap{padding-top:min(74vw,380px)}.hero2::before{background:linear-gradient(180deg,rgba(11,24,41,0) 0%,rgba(11,24,41,0) 40%,#0B1829 min(80vw,410px))}}
