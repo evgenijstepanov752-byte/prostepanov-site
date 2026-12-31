@@ -393,14 +393,14 @@ def demo_total():
 def p_home():
     R = ""
     tot = demo_total()
-    hero = f"""<section class="hero2"><div class="bgimg" aria-hidden="true"></div><div class="wrap">
+    hero = f"""<section class="hero2"><div class="bgimg" aria-hidden="true"></div><div class="photo" role="img" aria-label="Иллюстрация: инженер с планшетом на промышленном объекте"></div><div class="wrap">
  <div class="txt">
   <div class="eyebrow">Industrial Intelligence · ИИ + инженер</div>
-  <h1>Инженерный контроль. Точность в цифрах. <em>Защита бюджета.</em></h1>
+  <h1>Инженерный контроль.<br>Точность в&nbsp;цифрах. <em>Защита бюджета.</em></h1>
   <p class="lead">Проверяем сметы, объёмы работ, КС-2 и рабочую документацию. Готовим техническую документацию ПНР для строительных и промышленных объектов.</p>
   <div class="btns"><a class="btn btn-primary" href="#diag" data-goal="cta_free_hero">Проверить 10 листов бесплатно</a><a class="btn btn-line" href="media/primer-otcheta.pdf" target="_blank" rel="noopener" data-viewer="0" data-goal="cta_report_hero">Посмотреть пример отчёта</a></div>
  </div>
- <figure class="boss" style="margin:0"><img src="media/rukovoditel.jpg" alt="{BOSS} — руководитель PROSTEPANOV ENGINEERING AI" width="900" height="1350" fetchpriority="high"><figcaption class="cap"><b>{BOSS}</b><span>Руководитель · команда с опытом в строительстве более 5 лет</span></figcaption></figure>
+
 </div></section>"""
     K = [("rub", f"<b data-count='{tot}' data-suf=' ₽'>{fnum(tot)} ₽</b>", "найдено завышение объёмов"),
          ("list", "<b data-count='14'>14</b>", "позиций ВОР сверено со сметой"),
